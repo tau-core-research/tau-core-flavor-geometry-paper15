@@ -1,6 +1,8 @@
 \documentclass[11pt]{article}
 \usepackage[a4paper,margin=1in]{geometry}
 \usepackage{amsmath,amssymb,booktabs}
+\usepackage{array}
+\usepackage{longtable}
 \usepackage{hyperref}
 
 \title{Tau Core Flavor Geometry v1.1:\\
@@ -47,6 +49,28 @@ establish the propagation residual in real data.  Standard neutrino-fit
 references such as NuFIT and the Particle Data Group provide experimental
 context, not proof of the Tau Core interpretation \cite{Esteban2024NuFIT60,PDG2024}.
 
+\begin{table}[h]
+\centering
+\begin{tabular}{p{0.24\linewidth}p{0.66\linewidth}}
+\toprule
+Status level & Content in this paper \\
+\midrule
+Internal algebraic claims &
+Closure-channel balance inside the frozen TC-FLAVOR v1.1 ansatz, the
+neutrino \(3:8\) generator, the mass-splitting ratio, PMNS branch outputs, and
+the charged-lepton Koide/split-angle block. \\
+Conditional claims &
+Orbit-Majorana interpretation, \(m_{\beta\beta}\) estimate, CKM toy
+interpretation, and propagation residual candidate. \\
+Not claimed &
+Empirical validation, Standard Model replacement, full CKM/quark-mass
+recovery, full parent-action derivation, real long-baseline residual detection,
+or proof of Tau Core. \\
+\bottomrule
+\end{tabular}
+\caption{Claim-boundary levels used throughout the Paper 15 package.}
+\end{table}
+
 \section{Meta-Principles}
 
 The guiding interpretation is
@@ -73,6 +97,19 @@ For a minimal three-flavor readout this produces the characteristic counts
 In Tau Core language, these are not asserted as fundamental particle facts.
 They are branch-specific closure/readout-role counts inside the flavor
 candidate.
+
+The important architecture point is that this branch does not start by placing
+Yukawa matrices at the Tau base.  Instead it asks whether flavor textures can
+be read as a selected low-dimensional closure geometry.  In this reading,
+``flavor'' is not a new primitive but a readout class:
+\[
+\text{Tau closure roles}\rightarrow
+\text{particle-sector family basis}\rightarrow
+\text{observed mixing and mass ratios}.
+\]
+This parallels the common Tau Core pattern used elsewhere in the programme:
+source-side morphology is first selected in a pre-readout domain, and sector
+observables appear only after a typed readout map is supplied.
 
 \section{Neutrino 3:8 Lock}
 
@@ -126,6 +163,11 @@ The minimal branch prefers normal ordering with \(m_1\simeq0\),
 \(\Sigma m_\nu\simeq0.059\,\mathrm{eV}\).  These are model outputs, not
 empirical detections.
 
+The branch is intentionally sharp: confirmed inverted ordering would directly
+challenge the minimal TC-FLAVOR v1.1 neutrino block.  This is a useful feature
+of the candidate, because it makes the flavor route more falsifiable than a
+purely adjustable texture model.
+
 \section{PMNS as Readout Misalignment}
 
 The PMNS matrix is interpreted as
@@ -162,6 +204,31 @@ for the preferred lower, central, and upper branches.  The associated CP
 branches are near \(\delta_{CP}/\pi\simeq0.53\) and \(1.47\), with the same
 claim boundary as above.
 
+\begin{table}[h]
+\centering
+\begin{tabular}{rrrr}
+\toprule
+\(n_{\mu\tau}\) & \(\sin^2\theta_{23}\) & \(\delta_{CP}/\pi\), \(A_+\) & \(\delta_{CP}/\pi\), \(A_-\) \\
+\midrule
+-3 & 0.444159 & 0.513699 & 1.486301 \\
+-2 & 0.462851 & 0.519473 & 1.480527 \\
+-1 & 0.481608 & 0.525215 & 1.474785 \\
+0  & 0.500396 & 0.530941 & 1.469059 \\
+1  & 0.519184 & 0.536667 & 1.463333 \\
+2  & 0.537938 & 0.542411 & 1.457589 \\
+3  & 0.556627 & 0.548186 & 1.451814 \\
+\bottomrule
+\end{tabular}
+\caption{Frozen atmospheric and CP branch table reproduced from the TC-FLAVOR
+v1.1 reference implementation.}
+\end{table}
+
+The branch table should not be read as a fit table.  The integer
+\(n_{\mu\tau}\) labels a discrete charged-lepton readout-leakage branch in the
+frozen ansatz.  The model is therefore vulnerable to future global-fit
+stabilization of \(\theta_{23}\) outside the stated branch envelope, or to a
+stable CP-conserving \(\delta_{CP}\) result.
+
 \section{Charged-Lepton Amplitude Geometry}
 
 Let
@@ -193,6 +260,15 @@ The Koide relation is a known empirical mass relation in flavor physics
 \cite{Koide1981}; the Tau Core statement here is only that the supplied
 candidate reads it as a closure-amplitude balance.
 
+In the reference calculation, the split-plane construction sorts the squared
+amplitudes and returns
+\[
+m_\tau/m_e\simeq3477.473,\qquad Q_\ell\simeq0.6666667.
+\]
+This is an internal algebraic reproduction of the supplied ansatz.  It does
+not explain running masses, renormalization-scale stability, or why the
+charged-lepton block should be selected from the bare Tau base.
+
 \section{Dirac/Majorana and CKM Status}
 
 Tau inversion maps \(S\mapsto S\) and \(A\mapsto -A\), so strict Majorana
@@ -216,6 +292,17 @@ This is conditional.  The CKM sector remains toy-level, with
 \qquad \delta_q=\frac{3\pi}{8}.
 \]
 No full quark-mass or CKM derivation is claimed.
+
+The CKM toy block gives
+\[
+s_{12}\simeq0.2222,\qquad
+s_{23}\simeq0.04115,\qquad
+s_{13}\simeq0.00366,\qquad
+J_q\simeq3.0\times10^{-5}.
+\]
+These values are included because they make the flavor candidate testable as a
+hierarchical texture grammar, not because the quark sector is solved.  The
+quark-mass problem, running/matching, and non-toy CKM closure remain open.
 
 \section{Two-Component Propagation Candidate}
 
@@ -247,6 +334,13 @@ This is toy-level.  A real test would require public or simulated
 long-baseline likelihoods and explicit standard/NSI/systematic absorption
 controls.
 
+The supplied package reports reduced toy stress tests against standard refits,
+NSI-like toy refits, energy-smearing, energy-scale nuisance, and flux/background
+shape nuisance.  This manuscript records that status only as a route target.
+It does not count those toy stress tests as empirical evidence.  A future
+upgrade would have to use DUNE/T2K/NOvA-like likelihood machinery or a public
+surrogate with frozen nuisance treatment.
+
 \section{Falsification Gates}
 
 The minimal model is strongly challenged by confirmed inverted ordering,
@@ -257,6 +351,69 @@ assumptions, stable CP-conserving \(\delta_{CP}\), stable deviations of
 \(\sin^2\theta_{23}<0.43\) or \(>0.57\), or full long-baseline likelihoods that
 absorb the propagation candidate into standard plus NSI plus systematic
 nuisances.
+
+\subsection{Yellow-Zone Outcomes}
+
+The following outcomes would not immediately falsify the candidate, but would
+force nonminimal perturbations or branch choices:
+
+\begin{itemize}
+\item \(\sin^2\theta_{23}\simeq0.463\) or \(0.538\), interpreted as a
+nonminimal octant-leakage branch.
+\item \(\Sigma m_\nu\simeq0.07\text{--}0.09\,\mathrm{eV}\), interpreted as a
+lightest-mass lift or nonminimal mass-scale correction.
+\item \(m_{\beta\beta}\simeq5\text{--}10\,\mathrm{meV}\), interpreted as a
+nonminimal Majorana phase or mass correction.
+\item CKM deviations that preserve hierarchy but require closure
+renormalization.
+\end{itemize}
+
+\subsection{Green-Zone Signature}
+
+A high-compatibility future pattern would include:
+
+\begin{itemize}
+\item normal ordering;
+\item \(\sin^2\theta_{13}\simeq0.0226\);
+\item \(\sin^2\theta_{12}\simeq0.304\);
+\item \(\sin^2\theta_{23}\simeq0.482\), \(0.500\), or \(0.519\);
+\item \(\delta_{CP}\simeq0.53\pi\) or \(1.47\pi\);
+\item \(\Sigma m_\nu\simeq0.059\,\mathrm{eV}\);
+\item orbit-Majorana signal at a few meV if neutrinos are Majorana;
+\item a long-baseline propagation residual compatible with
+\(\epsilon_{-1}=0.02\), \(\epsilon_2=0.04\), and not fully absorbed by
+standard/NSI/systematic controls.
+\end{itemize}
+
+\section{Frozen Prediction Table}
+
+\begin{longtable}{p{0.42\linewidth}p{0.25\linewidth}p{0.23\linewidth}}
+\toprule
+Quantity & TC-FLAVOR v1.1 value & Status \\
+\midrule
+\endhead
+Neutrino generator & \(-3S+8A\) & locked \\
+\(\Delta m^2_{21}/\Delta m^2_{31}\) & 0.030709 & locked \\
+Ordering & normal & locked minimal \\
+\(\sin^2\theta_{13}\) & 0.022663 & locked \\
+\(\sin^2\theta_{12}\) & 0.303890 & locked \\
+Preferred lower \(\sin^2\theta_{23}\) & 0.481608 & branch \\
+Minimal \(\sin^2\theta_{23}\) & 0.500396 & branch \\
+Preferred upper \(\sin^2\theta_{23}\) & 0.519184 & branch \\
+\(\delta_{CP}/\pi\), \(A_+\) minimal & 0.530941 & branch \\
+\(\delta_{CP}/\pi\), \(A_-\) minimal & 1.469059 & branch \\
+\(\Sigma m_\nu\) & \(0.059\,\mathrm{eV}\) & minimal \\
+\(m_\beta\) & \(0.009\,\mathrm{eV}\) & minimal \\
+\(m_{\beta\beta}\) & \(1.5\text{--}3.7\,\mathrm{meV}\) & conditional orbit-Majorana \\
+Charged-lepton \(Q_\ell\) & \(2/3\) & locked \\
+Charged-lepton split angle & \(-2/9\) & locked \\
+CKM anchor & \(\lambda_q\simeq2/9\) & toy \\
+Propagation \(\epsilon_{-1}\) & 0.02 & toy candidate \\
+Propagation \(\epsilon_2\) & 0.04 & toy candidate \\
+\bottomrule
+\caption{Machine-readable counterpart:
+\texttt{data/derived/tc\_flavor\_v1\_1/prediction\_table.csv}.}
+\end{longtable}
 
 \section{Reproducibility}
 
@@ -273,6 +430,19 @@ The full package is rebuilt with
 \[
 \texttt{python scripts/reproduce.py}.
 \]
+The reproduction contract runs four steps:
+\begin{enumerate}
+\item execute the reference algebra script;
+\item compile this manuscript to \texttt{main.pdf};
+\item build \texttt{arxiv\_submission\_source.zip};
+\item run the public pytest checks.
+\end{enumerate}
+The expected completion marker is:
+\[
+\texttt{PAPER15\_REPRODUCTION\_COMPLETE}.
+\]
+The public tests verify required files, locked reference-script output,
+prediction-table markers, claim-boundary phrases, and arXiv source contents.
 
 \section{Conclusion}
 
