@@ -66,12 +66,29 @@ def test_claim_boundaries_are_explicit():
         assert phrase in text
 
 
+def test_manuscript_includes_explanatory_figures():
+    text = (ROOT / "paper15_submission_source/main.tex").read_text()
+    required_captions = [
+        "Paper 15 derivation architecture",
+        "The \\(3:8\\) neutrino lock as a closure-density balance",
+        "PMNS readout-misalignment structure",
+        "Falsification and severity map",
+        "Placement of TC-FLAVOR inside the broader Tau Core architecture",
+    ]
+    for caption in required_captions:
+        assert caption in text
+    assert "\\usepackage{tikz}" in text
+    assert text.count("\\begin{tikzpicture}") >= 5
+
+
 def test_arxiv_zip_excludes_pdf_after_build():
     zip_path = ROOT / "arxiv_submission_source.zip"
     if not zip_path.exists():
         subprocess.check_call([sys.executable, "scripts/build_arxiv_source.py"], cwd=ROOT)
     with zipfile.ZipFile(zip_path) as zf:
         names = set(zf.namelist())
+        main_tex = zf.read("main.tex").decode()
     assert "main.tex" in names
     assert "refs.bib" in names
     assert "main.pdf" not in names
+    assert "\\begin{tikzpicture}" in main_tex
