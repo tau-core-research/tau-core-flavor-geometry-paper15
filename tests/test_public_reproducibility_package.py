@@ -73,12 +73,13 @@ def test_manuscript_includes_explanatory_figures():
         "The \\(3:8\\) neutrino lock as a closure-density balance",
         "PMNS readout-misalignment structure",
         "Falsification and severity map",
+        "Visual compatibility screen for the three mixing-angle observables",
         "Placement of TC-FLAVOR inside the broader Tau Core architecture",
     ]
     for caption in required_captions:
         assert caption in text
     assert "\\usepackage{tikz}" in text
-    assert text.count("\\begin{tikzpicture}") >= 5
+    assert text.count("\\begin{tikzpicture}") >= 6
 
 
 def test_arxiv_zip_excludes_pdf_after_build():

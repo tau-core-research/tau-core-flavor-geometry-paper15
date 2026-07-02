@@ -42,7 +42,7 @@ and a Two-Component Propagation Candidate}
     fill=tclight,
     inner sep=5pt,
     minimum height=8mm,
-    font=\small
+    font=\footnotesize
   },
   tcansatz/.style={
     draw=tcorange,
@@ -52,7 +52,7 @@ and a Two-Component Propagation Candidate}
     fill=orange!8,
     inner sep=5pt,
     minimum height=8mm,
-    font=\small
+    font=\footnotesize
   },
   tcderived/.style={
     draw=tcgreen,
@@ -62,7 +62,7 @@ and a Two-Component Propagation Candidate}
     fill=green!7,
     inner sep=5pt,
     minimum height=8mm,
-    font=\small
+    font=\footnotesize
   },
   tctest/.style={
     draw=tcred,
@@ -72,7 +72,7 @@ and a Two-Component Propagation Candidate}
     fill=red!6,
     inner sep=5pt,
     minimum height=8mm,
-    font=\small
+    font=\footnotesize
   },
   tcarrow/.style={-{Latex[length=2.2mm]}, very thick, draw=tcgray},
   tcweak/.style={-{Latex[length=2.0mm]}, thick, dashed, draw=tcgray}
@@ -294,14 +294,13 @@ the status separation that will be used throughout the manuscript.
 
 \begin{figure}[htbp]
 \centering
-\resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[node distance=10mm and 8mm]
-\node[tcansatz, minimum width=32mm] (base) {Tau base field\\and seed\\\emph{not derived here}};
-\node[tcansatz, minimum width=36mm, right=12mm of base] (roles) {selected flavor\\closure roles\\\((3,8,9,48)\)};
-\node[tcansatz, minimum width=36mm, right=12mm of roles] (balance) {closure-density\\balance\\\(A_i/d_i\)};
-\node[tcderived, minimum width=38mm, below=15mm of balance] (algebra) {algebraic core\\\(G_\nu=-3S+8A\)\\\(R_\ell^\dagger R_\nu\)};
-\node[tcderived, minimum width=37mm, left=12mm of algebra] (outputs) {frozen outputs\\mass ratio\\PMNS branches\\Koide form};
-\node[tctest, minimum width=36mm, left=12mm of outputs] (tests) {external tests\\NuFIT screen\\future likelihoods\\falsifiers};
+\node[tcansatz, minimum width=29mm] (base) {Tau base field\\and seed\\\emph{not derived here}};
+\node[tcansatz, minimum width=32mm, right=7mm of base] (roles) {selected flavor\\closure roles\\\((3,8,9,48)\)};
+\node[tcansatz, minimum width=32mm, right=7mm of roles] (balance) {closure-density\\balance\\\(A_i/d_i\)};
+\node[tcderived, minimum width=34mm, below=15mm of balance] (algebra) {algebraic core\\\(G_\nu=-3S+8A\)\\\(R_\ell^\dagger R_\nu\)};
+\node[tcderived, minimum width=34mm, left=7mm of algebra] (outputs) {frozen outputs\\mass ratio\\PMNS branches\\Koide form};
+\node[tctest, minimum width=32mm, left=7mm of outputs] (tests) {external tests\\NuFIT screen\\future likelihoods\\falsifiers};
 
 \draw[tcarrow] (base) -- (roles);
 \draw[tcarrow] (roles) -- (balance);
@@ -311,13 +310,7 @@ the status separation that will be used throughout the manuscript.
 
 \node[draw=tcgray, rounded corners=2pt, fit=(roles)(balance)(algebra)(outputs),
       inner sep=5mm, label={[font=\small\bfseries,tcgray]above:Paper 15 internal proof package}] {};
-\node[font=\scriptsize, tcgray, align=center, below=3mm of tests]
-{red: compatibility and falsification interface};
-\node[font=\scriptsize, tcgray, align=center, below=3mm of algebra]
-{green: algebraic consequences inside the frozen ansatz};
-\node[font=\scriptsize, tcgray, align=center, below=3mm of base]
-{orange: declared assumptions or open source-selection};
-\end{tikzpicture}}
+\end{tikzpicture}
 \caption{Paper 15 derivation architecture.  Orange nodes are assumptions or
 declared ansatz components, green nodes are algebraic consequences inside the
 frozen package, and the red node is an external-test interface.  The figure
@@ -409,7 +402,6 @@ counts is shown schematically in Figure~\ref{fig:three-eight-lock}.
 
 \begin{figure}[htbp]
 \centering
-\resizebox{0.92\linewidth}{!}{%
 \begin{tikzpicture}[node distance=10mm and 16mm]
 \node[tcansatz, minimum width=35mm] (fam) {family carrier\\\(d_S=3\)\\democratic exchange};
 \node[tcansatz, minimum width=39mm, right=of fam] (ori) {orientation carrier\\\(d_A=8=3^2-1\)\\traceless channel};
@@ -425,7 +417,7 @@ counts is shown schematically in Figure~\ref{fig:three-eight-lock}.
 \draw[tcarrow] (ratio) -- (spectrum);
 \draw[tcarrow] (gen) -- (spectrum);
 
-\end{tikzpicture}}
+\end{tikzpicture}
 \caption{The \(3:8\) neutrino lock as a closure-density balance.  The
 family-carrier and traceless-orientation counts are declared role counts; once
 they are accepted, the coefficient ratio and mass-splitting ratio follow
@@ -580,14 +572,13 @@ postulate.
 
 \begin{figure}[htbp]
 \centering
-\resizebox{\linewidth}{!}{%
-\begin{tikzpicture}[node distance=10mm and 9mm]
+\begin{tikzpicture}[node distance=10mm and 8mm]
 \node[tcansatz, minimum width=30mm] (nu) {neutrino readout\\frame \(R_\nu\)\\\(3:8\) orientation};
 \node[tcansatz, minimum width=31mm, below=13mm of nu] (lep) {charged-lepton\\frame \(R_\ell\)\\\(1/48,n/48\) leakage};
-\node[tcderived, minimum width=38mm, right=19mm of $(nu)!0.5!(lep)$] (pmns) {relative frame\\\(\displaystyle U_{\rm PMNS}=R_\ell^\dagger R_\nu\)};
+\node[tcderived, minimum width=36mm, right=12mm of $(nu)!0.5!(lep)$] (pmns) {relative frame\\\(\displaystyle U_{\rm PMNS}=R_\ell^\dagger R_\nu\)};
 \node[tcderived, minimum width=34mm, right=12mm of pmns] (locked) {locked angles\\\(\sin^2\theta_{13}\)\\\(\sin^2\theta_{12}\)};
-\node[tcderived, minimum width=35mm, below=11mm of locked] (branches) {finite branch ladder\\\(\theta_{23},\delta_{CP}\)\\\(n_{\mu\tau}/48\)};
-\node[tctest, minimum width=35mm, right=18mm of locked] (fits) {oscillation-fit\\comparison\\branch falsifiers};
+\node[tcderived, minimum width=34mm, below=10mm of locked] (branches) {finite branch ladder\\\(\theta_{23},\delta_{CP}\)\\\(n_{\mu\tau}/48\)};
+\node[tctest, minimum width=34mm, below=10mm of branches] (fits) {oscillation-fit\\comparison\\branch falsifiers};
 
 \draw[tcarrow] (nu) -- (pmns);
 \draw[tcarrow] (lep) -- (pmns);
@@ -599,7 +590,7 @@ postulate.
 
 \node[draw=tcgray, rounded corners=2pt, fit=(nu)(lep)(pmns)(locked)(branches),
       inner sep=4mm, label={[font=\small\bfseries,tcgray]above:Readout misalignment block}] {};
-\end{tikzpicture}}
+\end{tikzpicture}
 \caption{PMNS readout-misalignment structure.  The matrix is not treated as a
 primitive Tau object; it is the relative orientation of the neutrino and
 charged-lepton readout frames.  Locked reactor/solar predictions and the
@@ -907,7 +898,6 @@ would have very different implications.
 
 \begin{figure}[htbp]
 \centering
-\resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[node distance=8mm and 8mm]
 \node[tcderived, minimum width=36mm] (green) {green zone\\locked values remain\\presently compatible};
 \node[tcansatz, minimum width=38mm, right=of green] (yellow) {yellow zone\\branch choice or\\nonminimal perturbation};
@@ -926,7 +916,7 @@ would have very different implications.
 
 \node[font=\scriptsize, tcgray, align=center, above=2mm of yellow]
 {severity increases from left to right};
-\end{tikzpicture}}
+\end{tikzpicture}
 \caption{Falsification and severity map.  The diagram distinguishes local
 branch failures from failures of the minimal neutrino/PMNS block and from the
 much stronger claim that the broader Tau Core closure/readout grammar has
@@ -1006,7 +996,55 @@ The comparison has two implications.  First, the locked solar and reactor
 angles are in the broad current allowed ranges.  Second, the atmospheric and
 CP sector should not be overinterpreted: present global fits have octant and CP
 structure, and a true paper-level validation would require a likelihood-level
-comparison rather than a table lookup.
+comparison rather than a table lookup.  Figure~\ref{fig:nufit-range-plot}
+visualizes the same comparison as a range plot.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\footnotesize]
+\node[anchor=west,font=\footnotesize\bfseries,tcgray] at (3.8,4.05)
+{NuFIT 6.0 NO \(3\sigma\) ranges with frozen TC-FLAVOR markers};
+\draw[tcgray,line width=1.1pt] (4.0,3.35) -- (11.2,3.35);
+\draw[tcgray,line width=1.1pt] (4.0,2.15) -- (11.2,2.15);
+\draw[tcgray,line width=1.1pt] (4.0,0.95) -- (11.2,0.95);
+
+\node[anchor=east] at (3.65,3.35) {\(\sin^2\theta_{13}\)};
+\node[anchor=east] at (3.65,2.15) {\(\sin^2\theta_{12}\)};
+\node[anchor=east] at (3.65,0.95) {\(\sin^2\theta_{23}\)};
+
+\node[anchor=north,font=\scriptsize,tcgray] at (4.0,3.13) {0.02030};
+\node[anchor=north,font=\scriptsize,tcgray] at (11.2,3.13) {0.02388};
+\node[anchor=north,font=\scriptsize,tcgray] at (4.0,1.93) {0.275};
+\node[anchor=north,font=\scriptsize,tcgray] at (11.2,1.93) {0.345};
+\node[anchor=north,font=\scriptsize,tcgray] at (4.0,0.73) {0.435};
+\node[anchor=north,font=\scriptsize,tcgray] at (11.2,0.73) {0.585};
+
+% NuFIT best-fit ticks.
+\draw[tcred,line width=1.4pt] (7.72,3.13) -- (7.72,3.57);
+\draw[tcred,line width=1.4pt] (7.39,1.93) -- (7.39,2.37);
+\draw[tcred,line width=1.4pt] (5.68,0.73) -- (5.68,1.17);
+
+% TC-FLAVOR frozen markers.
+\filldraw[tcgreen] (8.75,3.35) circle (2.3pt);
+\filldraw[tcgreen] (6.97,2.15) circle (2.3pt);
+\filldraw[tcgreen] (6.24,0.95) circle (2.3pt);
+\filldraw[tcgreen] (7.14,0.95) circle (2.3pt);
+\filldraw[tcgreen] (8.04,0.95) circle (2.3pt);
+
+\draw[tcred,line width=1.4pt] (4.05,4.55) -- (4.05,4.95);
+\node[anchor=west,font=\scriptsize] at (4.25,4.75) {NuFIT best-fit value};
+\filldraw[tcgreen] (7.2,4.75) circle (2.3pt);
+\node[anchor=west,font=\scriptsize] at (7.4,4.75) {TC-FLAVOR frozen marker};
+\node[anchor=west,font=\scriptsize,tcgray] at (4.0,4.35)
+{horizontal bars show quoted NuFIT \(3\sigma\) intervals; this is not a likelihood plot};
+\end{tikzpicture}
+\caption{Visual compatibility screen for the three mixing-angle observables
+listed in Table~6.  Green markers are frozen TC-FLAVOR values; red ticks are
+NuFIT best-fit values; gray horizontal bars are quoted NuFIT \(3\sigma\)
+intervals.  The plot is for orientation only and is not a substitute for a
+likelihood analysis.}
+\label{fig:nufit-range-plot}
+\end{figure}
 
 \section{Open Proof Obligations}
 
@@ -1109,14 +1147,13 @@ Figure~\ref{fig:tau-architecture-placement}.
 
 \begin{figure}[htbp]
 \centering
-\resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[node distance=9mm and 8mm]
-\node[tcansatz, minimum width=34mm] (field) {Tau base field\\pre-spacetime};
-\node[tcansatz, minimum width=36mm, right=14mm of field] (seed) {morphological\\seed/constraint};
-\node[tcansatz, minimum width=37mm, right=14mm of seed] (morph) {stable morphology\\closure roles};
-\node[tcderived, minimum width=36mm, below=16mm of morph] (flavor) {flavor readout\\Paper 15};
-\node[tcbox, minimum width=36mm, right=14mm of flavor] (flobs) {masses, PMNS\\Koide block\\test gates};
-\node[tcbox, minimum width=36mm, left=14mm of flavor] (other) {other readouts\\gravity, time\\quantum, lensing};
+\node[tcansatz, minimum width=30mm] (field) {Tau base field\\pre-spacetime};
+\node[tcansatz, minimum width=32mm, right=9mm of field] (seed) {morphological\\seed/constraint};
+\node[tcansatz, minimum width=33mm, right=9mm of seed] (morph) {stable morphology\\closure roles};
+\node[tcderived, minimum width=32mm, below=16mm of morph] (flavor) {flavor readout\\Paper 15};
+\node[tcbox, minimum width=32mm, right=9mm of flavor] (flobs) {masses, PMNS\\Koide block\\test gates};
+\node[tcbox, minimum width=32mm, left=9mm of flavor] (other) {other readouts\\gravity, time\\quantum, lensing};
 
 \draw[tcarrow] (field) -- (seed);
 \draw[tcarrow] (seed) -- (morph);
@@ -1131,7 +1168,7 @@ Figure~\ref{fig:tau-architecture-placement}.
 {upstream source selection remains open};
 \node[font=\scriptsize, tcgray, align=center, below=3mm of other]
 {dashed arrows: future common-morphology constraints};
-\end{tikzpicture}}
+\end{tikzpicture}
 \caption{Placement of TC-FLAVOR inside the broader Tau Core architecture.  Paper
 15 studies a flavor-sector readout candidate of a stable morphology.  It does
 not derive the Tau base field, the initial seed, or the full common morphology.}
