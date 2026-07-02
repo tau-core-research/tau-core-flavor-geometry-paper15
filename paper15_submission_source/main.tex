@@ -3,6 +3,7 @@
 \usepackage{amsmath,amssymb,booktabs}
 \usepackage{array}
 \usepackage{longtable}
+\usepackage{tabularx}
 \usepackage{graphicx}
 \usepackage{xcolor}
 \usepackage{tikz}
@@ -17,6 +18,8 @@ and a Two-Component Propagation Candidate}
 
 \newcommand{\TC}{\mathrm{TC}}
 \newcommand{\diag}{\operatorname{diag}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\setlength{\emergencystretch}{2em}
 
 \definecolor{tcblue}{RGB}{39,94,145}
 \definecolor{tcgreen}{RGB}{52,132,93}
@@ -24,6 +27,12 @@ and a Two-Component Propagation Candidate}
 \definecolor{tcred}{RGB}{174,64,64}
 \definecolor{tcgray}{RGB}{90,96,105}
 \definecolor{tclight}{RGB}{244,247,250}
+\hypersetup{
+  colorlinks=true,
+  linkcolor=tcblue,
+  citecolor=tcblue,
+  urlcolor=tcblue
+}
 \tikzset{
   tcbox/.style={
     draw=tcblue,
@@ -280,7 +289,8 @@ Koide balance from Tau-side source selection rather than imposing them as a
 branch ansatz.
 \end{enumerate}
 This paper fills the algebraic middle of the chain and leaves these upstream
-obligations explicit.
+obligations explicit.  Figure~\ref{fig:derivation-architecture} summarizes
+the status separation that will be used throughout the manuscript.
 
 \begin{figure}[htbp]
 \centering
@@ -313,6 +323,7 @@ declared ansatz components, green nodes are algebraic consequences inside the
 frozen package, and the red node is an external-test interface.  The figure
 explicitly separates Tau-side source selection from the reproducible flavor
 algebra.}
+\label{fig:derivation-architecture}
 \end{figure}
 
 \section{Neutrino 3:8 Lock}
@@ -393,7 +404,8 @@ orientation/operator count naturally available once a three-state readout
 carrier is used.  This resembles the familiar traceless \(3\times3\) operator
 count, but the claim here is weaker: TC-FLAVOR uses it as a candidate
 Tau-closure role count, not as a proof that the Standard Model flavor sector is
-literally an \(SU(3)\) gauge sector.
+literally an \(SU(3)\) gauge sector.  The role of the two active channel
+counts is shown schematically in Figure~\ref{fig:three-eight-lock}.
 
 \begin{figure}[htbp]
 \centering
@@ -403,7 +415,7 @@ literally an \(SU(3)\) gauge sector.
 \node[tcansatz, minimum width=39mm, right=of fam] (ori) {orientation carrier\\\(d_A=8=3^2-1\)\\traceless channel};
 \node[tcbox, minimum width=34mm, below=12mm of $(fam)!0.5!(ori)$] (density) {protected density\\\(\displaystyle b/3+c/8=0\)};
 \node[tcderived, minimum width=33mm, below left=13mm and -2mm of density] (ratio) {coefficient lock\\\(\displaystyle b/c=-3/8\)};
-\node[tcderived, minimum width=37mm, below right=13mm and -2mm of density] (gen) {primitive generator\\\(\displaystyle G_\nu=-3S+8A\)};
+\node[tcderived, minimum width=37mm, below right=13mm and -2mm of density] (gen) {integer representative\\\(\displaystyle G_\nu=-3S+8A\)};
 \node[tcderived, minimum width=41mm, below=14mm of $(ratio)!0.5!(gen)$] (spectrum) {closure spectrum\\\(\displaystyle \Delta m^2_{21}/\Delta m^2_{31}=0.030709\)};
 
 \draw[tcarrow] (fam) -- (density);
@@ -418,6 +430,7 @@ literally an \(SU(3)\) gauge sector.
 family-carrier and traceless-orientation counts are declared role counts; once
 they are accepted, the coefficient ratio and mass-splitting ratio follow
 algebraically.}
+\label{fig:three-eight-lock}
 \end{figure}
 
 \subsection{Internal Proposition}
@@ -561,7 +574,9 @@ lock.  It is a second readout use of the same closure grammar.
 The proof status is conditional.  The matrix multiplication and resulting
 observables are reproducible.  The deeper Tau-side derivation of the leakage
 operators and the \(48\)-channel charged-lepton denominator remains an open
-selection problem.
+selection problem.  Figure~\ref{fig:pmns-readout} summarizes this as a
+relative-readout construction rather than as a primitive mixing-matrix
+postulate.
 
 \begin{figure}[htbp]
 \centering
@@ -590,6 +605,7 @@ primitive Tau object; it is the relative orientation of the neutrino and
 charged-lepton readout frames.  Locked reactor/solar predictions and the
 finite atmospheric/CP branch ladder are separated because they have different
 falsification behavior.}
+\label{fig:pmns-readout}
 \end{figure}
 
 \subsection{Leading-Order Angle Logic}
@@ -858,8 +874,8 @@ standard/NSI/systematic controls.
 
 \begin{table}[htbp]
 \centering
-\small
-\begin{tabular}{p{0.31\linewidth}p{0.52\linewidth}}
+\footnotesize
+\begin{tabularx}{0.92\linewidth}{YY}
 \toprule
 Observed or derived failure & Consequence for TC-FLAVOR v1.1 \\
 \midrule
@@ -879,16 +895,21 @@ automatically refuted. \\
 Quark data require incompatible hierarchy & CKM toy grammar fails; neutrino
 and charged-lepton locks remain separately testable. \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \caption{Failure-mode map.  The paper distinguishes local failure of a branch
 from failure of the whole Tau Core programme.}
 \end{table}
+
+The severity ladder associated with this table is shown in
+Figure~\ref{fig:falsification-map}.  This distinction is important because a
+failed toy propagation residual and a failed locked reactor-angle prediction
+would have very different implications.
 
 \begin{figure}[htbp]
 \centering
 \resizebox{\linewidth}{!}{%
 \begin{tikzpicture}[node distance=8mm and 8mm]
-\node[tcderived, minimum width=36mm] (green) {green zone\\locked values survive\\present compatibility screens};
+\node[tcderived, minimum width=36mm] (green) {green zone\\locked values remain\\presently compatible};
 \node[tcansatz, minimum width=38mm, right=of green] (yellow) {yellow zone\\branch choice or\\nonminimal perturbation};
 \node[tctest, minimum width=38mm, right=of yellow] (red) {red zone\\minimal TC-FLAVOR\\block fails};
 \node[tctest, minimum width=40mm, below=16mm of yellow] (global) {programme-level risk\\shared closure/readout\\grammar fails across sectors};
@@ -898,9 +919,9 @@ from failure of the whole Tau Core programme.}
 
 \draw[tcarrow] (green) -- (yellow);
 \draw[tcarrow] (yellow) -- (red);
-\draw[tcarrow] (local) -- node[left,font=\scriptsize,align=center] {does not refute\\neutrino lock} (yellow);
-\draw[tcarrow] (hard) -- node[right,font=\scriptsize,align=center] {directly attacks\\minimal block} (red);
-\draw[tcweak] (red) -- node[right,font=\scriptsize,align=center] {only after repeated\\cross-sector failure} (global);
+\draw[tcarrow] (local) -- (yellow);
+\draw[tcarrow] (hard) -- (red);
+\draw[tcweak] (red) -- (global);
 \draw[tcweak] (yellow) -- (global);
 
 \node[font=\scriptsize, tcgray, align=center, above=2mm of yellow]
@@ -910,17 +931,20 @@ from failure of the whole Tau Core programme.}
 branch failures from failures of the minimal neutrino/PMNS block and from the
 much stronger claim that the broader Tau Core closure/readout grammar has
 failed.}
+\label{fig:falsification-map}
 \end{figure}
 
 \clearpage
 
 \section{Frozen Prediction Table}
 
-\begin{longtable}{p{0.42\linewidth}p{0.25\linewidth}p{0.23\linewidth}}
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{0.92\linewidth}{p{0.41\linewidth}p{0.24\linewidth}Y}
 \toprule
 Quantity & TC-FLAVOR v1.1 value & Status \\
 \midrule
-\endhead
 Neutrino generator & \(-3S+8A\) & locked \\
 \(\Delta m^2_{21}/\Delta m^2_{31}\) & 0.030709 & locked \\
 Ordering & normal & locked minimal \\
@@ -933,16 +957,20 @@ Preferred upper \(\sin^2\theta_{23}\) & 0.519184 & branch \\
 \(\delta_{CP}/\pi\), \(A_-\) minimal & 1.469059 & branch \\
 \(\Sigma m_\nu\) & \(0.059\,\mathrm{eV}\) & minimal \\
 \(m_\beta\) & \(0.009\,\mathrm{eV}\) & minimal \\
-\(m_{\beta\beta}\) & \(1.5\text{--}3.7\,\mathrm{meV}\) & conditional orbit-Majorana \\
+\(m_{\beta\beta}\) & \(1.5\text{--}3.7\,\mathrm{meV}\) & conditional \\
 Charged-lepton \(Q_\ell\) & \(2/3\) & locked \\
 Charged-lepton split angle & \(-2/9\) & locked \\
 CKM anchor & \(\lambda_q\simeq2/9\) & toy \\
 Propagation \(\epsilon_{-1}\) & 0.02 & toy candidate \\
 Propagation \(\epsilon_2\) & 0.04 & toy candidate \\
 \bottomrule
-\caption{Machine-readable counterpart:
-\texttt{data/derived/tc\_flavor\_v1\_1/prediction\_table.csv}.}
-\end{longtable}
+\end{tabularx}
+\caption{Frozen prediction table.}
+\end{table}
+
+\noindent\footnotesize Machine-readable counterpart:
+\texttt{data/derived/tc\_flavor\_v1\_1/prediction\_table.csv}.
+\normalsize
 
 \section{Comparison with Current Oscillation Fits}
 
@@ -958,7 +986,7 @@ Ref.~\cite{Esteban2024NuFIT60}.  The NuFIT table gives, for normal ordering,
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabular}{p{0.22\linewidth}p{0.20\linewidth}p{0.29\linewidth}p{0.15\linewidth}}
+\begin{tabularx}{0.96\linewidth}{p{0.20\linewidth}p{0.18\linewidth}Yp{0.15\linewidth}}
 \toprule
 Observable & TC-FLAVOR v1.1 & NuFIT 6.0 NO snapshot & Status \\
 \midrule
@@ -969,7 +997,7 @@ Observable & TC-FLAVOR v1.1 & NuFIT 6.0 NO snapshot & Status \\
 \(\delta_{CP}\) & \(\sim95.6^\circ\) or \(\sim264.4^\circ\) & \(212^\circ\); broad/non-Gaussian & inconclusive \\
 Ordering & normal & NO mildly preferred in IC24+SK table & compatible, not decisive \\
 \bottomrule
-\end{tabular}
+\end{tabularx}
 \caption{Current-fit comparison.  The right column is a compatibility screen,
 not a likelihood analysis.}
 \end{table}
@@ -1075,7 +1103,9 @@ ratio and PMNS leakage angle;
 needed before promotion.
 \end{enumerate}
 This makes the paper a bridge between the abstract Tau Core morphology/readout
-programme and a concrete particle-flavor testbed.
+programme and a concrete particle-flavor testbed.  The placement of this bridge
+inside the broader Tau Core architecture is shown in
+Figure~\ref{fig:tau-architecture-placement}.
 
 \begin{figure}[htbp]
 \centering
@@ -1105,6 +1135,7 @@ programme and a concrete particle-flavor testbed.
 \caption{Placement of TC-FLAVOR inside the broader Tau Core architecture.  Paper
 15 studies a flavor-sector readout candidate of a stable morphology.  It does
 not derive the Tau base field, the initial seed, or the full common morphology.}
+\label{fig:tau-architecture-placement}
 \end{figure}
 
 \section{Reproducibility}
