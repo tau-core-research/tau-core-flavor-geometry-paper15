@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "Tau Core Flavor Geometry Paper 15"
+message: "If you use this reproducibility package, please cite it as a Tau Core Research technical paper package."
+type: software
+authors:
+  - family-names: "Tau Core Research"
+    given-names: "Collaboration"
+date-released: 2026-07-02
+license: MIT
+repository-code: "https://github.com/tau-core-research/tau-core-flavor-geometry-paper15"

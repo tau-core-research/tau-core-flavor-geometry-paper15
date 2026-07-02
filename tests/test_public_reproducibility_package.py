@@ -1,0 +1,77 @@
+import csv
+import subprocess
+import sys
+import zipfile
+from pathlib import Path
+
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_required_files_exist():
+    required = [
+        "README.md",
+        "DATA_NOTICE.md",
+        "CITATION.cff",
+        "LICENSE",
+        "requirements.txt",
+        "paper15_submission_source/main.tex",
+        "paper15_submission_source/refs.bib",
+        "scripts/reproduce.py",
+        "scripts/build_arxiv_source.py",
+        "scripts/tc_flavor_v1_1_reference.py",
+        "data/derived/tc_flavor_v1_1/prediction_table.csv",
+        "docs/input_package/TC-FLAVOR-v1.1-technical-note.md",
+    ]
+    for rel in required:
+        assert (ROOT / rel).exists(), rel
+
+
+def test_reference_script_outputs_locked_values():
+    out = subprocess.check_output(
+        [sys.executable, "scripts/tc_flavor_v1_1_reference.py"],
+        cwd=ROOT,
+        text=True,
+    )
+    assert "Mass-splitting ratio: 0.030709223580835526" in out
+    assert "'sin2_theta13': 0.022662945958049827" in out
+    assert "'Koide_Q': 0.6666666666666665" in out
+
+
+def test_prediction_table_contains_frozen_markers():
+    rows = list(csv.DictReader((ROOT / "data/derived/tc_flavor_v1_1/prediction_table.csv").open()))
+    by_quantity = {row["quantity"]: row for row in rows}
+    assert by_quantity["neutrino_generator"]["prediction"] == "-3S+8A"
+    assert by_quantity["dm21_dm31_ratio"]["prediction"] == "0.030709"
+    assert by_quantity["propagation_epsilon_minus1"]["status"] == "toy_candidate"
+
+
+def test_claim_boundaries_are_explicit():
+    text = (ROOT / "README.md").read_text() + "\n" + (ROOT / "paper15_submission_source/main.tex").read_text()
+    forbidden = [
+        "we prove Tau Core",
+        "Tau Core is validated",
+        "Standard Model is replaced",
+        "we claim empirical confirmation",
+        "empirically confirmed",
+    ]
+    for phrase in forbidden:
+        assert phrase not in text
+    required = [
+        "does not claim empirical validation",
+        "does not replace the Standard Model",
+        "toy-level",
+    ]
+    for phrase in required:
+        assert phrase in text
+
+
+def test_arxiv_zip_excludes_pdf_after_build():
+    zip_path = ROOT / "arxiv_submission_source.zip"
+    if not zip_path.exists():
+        subprocess.check_call([sys.executable, "scripts/build_arxiv_source.py"], cwd=ROOT)
+    with zipfile.ZipFile(zip_path) as zf:
+        names = set(zf.namelist())
+    assert "main.tex" in names
+    assert "refs.bib" in names
+    assert "main.pdf" not in names

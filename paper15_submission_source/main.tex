@@ -1,0 +1,290 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage{hyperref}
+
+\title{Tau Core Flavor Geometry v1.1:\\
+A 3:8 Neutrino Lock, Charged-Lepton Amplitude Balance,\\
+and a Two-Component Propagation Candidate}
+\author{Tau Core Research}
+\date{July 2026}
+
+\newcommand{\TC}{\mathrm{TC}}
+\newcommand{\diag}{\operatorname{diag}}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We record a frozen Tau Core flavor-geometry candidate in which fermion flavor
+is modeled as closure-channel balance plus readout misalignment.  The strongest
+internal component is a three-flavor neutrino generator,
+\[
+G_\nu=-3S+8A,
+\]
+whose closure spectrum gives
+\[
+\frac{\Delta m^2_{21}}{\Delta m^2_{31}}
+=\frac{(8\sqrt{3}-9)^2}{(16\sqrt{3})^2}
+\simeq 0.030709.
+\]
+The same package gives PMNS-like readout-misalignment predictions,
+\(\sin^2\theta_{13}\simeq0.022663\) and
+\(\sin^2\theta_{12}\simeq0.303890\), together with a discrete atmospheric
+branch structure.  The charged-lepton sector is represented by Koide amplitude
+balance and a split-angle lock.  A two-component long-baseline propagation
+candidate is included only as a toy-level residual.  This paper is not a proof
+of Tau Core, not empirical validation, and does not replace the Standard Model.
+\end{abstract}
+
+\section{Scope and Claim Boundary}
+
+This manuscript packages the supplied TC-FLAVOR v1.1 technical note into a
+reproducible Paper 15 repository.  It should be read as a speculative internal
+model and prediction freeze.  It does not claim empirical validation, does not
+replace the Standard Model, does not fully derive CKM physics, and does not
+establish the propagation residual in real data.  Standard neutrino-fit
+references such as NuFIT and the Particle Data Group provide experimental
+context, not proof of the Tau Core interpretation \cite{Esteban2024NuFIT60,PDG2024}.
+
+\section{Meta-Principles}
+
+The guiding interpretation is
+\[
+\text{flavor}=\text{Tau closure geometry}+\text{readout misalignment}.
+\]
+The frozen package uses two meta-principles.
+
+\paragraph{TC-M1: closure-channel balance.}
+\[
+\sum_i \sigma_i\frac{A_i}{d_i}=0.
+\]
+Here \(A_i\) is a closure amplitude, \(d_i\) is the number of active closure
+channels, and \(\sigma_i\) is an orientation sign.
+
+\paragraph{TC-M2: active channel dimension.}
+\[
+d_i=\dim(\text{active closure-channel space}).
+\]
+For a minimal three-flavor readout this produces the characteristic counts
+\[
+3,\qquad 9=3^2,\qquad 8=3^2-1,\qquad 48=2\cdot3\cdot8.
+\]
+In Tau Core language, these are not asserted as fundamental particle facts.
+They are branch-specific closure/readout-role counts inside the flavor
+candidate.
+
+\section{Neutrino 3:8 Lock}
+
+Define
+\[
+S=\begin{pmatrix}
+0&1&1\\
+1&0&1\\
+1&1&0
+\end{pmatrix},
+\qquad
+A=i\begin{pmatrix}
+0&1&-1\\
+-1&0&1\\
+1&-1&0
+\end{pmatrix}.
+\]
+The candidate neutrino generator is
+\[
+G_\nu=bS+cA.
+\]
+Closure balance gives
+\[
+\frac{b}{3}+\frac{c}{8}=0,
+\qquad
+\frac{b}{c}=-\frac{3}{8},
+\]
+and the frozen normalization is
+\[
+\boxed{G_\nu=-3S+8A.}
+\]
+Its eigenvalues are
+\[
+\lambda_1=3-8\sqrt{3},\qquad
+\lambda_2=-6,\qquad
+\lambda_3=3+8\sqrt{3}.
+\]
+With minimal closure masses
+\[
+m_i^2\propto(\lambda_i-\lambda_1)^2,
+\]
+one obtains
+\[
+\boxed{
+\frac{\Delta m^2_{21}}{\Delta m^2_{31}}
+=\frac{(8\sqrt{3}-9)^2}{(16\sqrt{3})^2}
+\simeq0.030709.}
+\]
+The minimal branch prefers normal ordering with \(m_1\simeq0\),
+\(m_2\simeq8.8\,\mathrm{meV}\), \(m_3\simeq50\,\mathrm{meV}\), and
+\(\Sigma m_\nu\simeq0.059\,\mathrm{eV}\).  These are model outputs, not
+empirical detections.
+
+\section{PMNS as Readout Misalignment}
+
+The PMNS matrix is interpreted as
+\[
+U_{\mathrm{PMNS}}=R_\ell^\dagger R_\nu.
+\]
+The frozen formula is
+\[
+U_{\mathrm{PMNS}}^{\TC}
+=R_{23}\!\left(-\frac{n_{\mu\tau}}{48}\right)
+R_{12}\!\left(-\frac{1}{48}\right)
+U_0
+R_{23}\!\left(\arcsin\frac{3}{8\sqrt{2}},\pm\frac{\pi}{2}\right),
+\]
+where
+\[
+U_0=\begin{pmatrix}
+\sqrt{2/3} & 1/\sqrt{3} & 0\\
+-1/\sqrt{6} & 1/\sqrt{3} & 1/\sqrt{2}\\
+-1/\sqrt{6} & 1/\sqrt{3} & -1/\sqrt{2}
+\end{pmatrix}.
+\]
+The locked values are
+\[
+\boxed{\sin^2\theta_{13}\simeq0.022663,}
+\qquad
+\boxed{\sin^2\theta_{12}\simeq0.303890.}
+\]
+The atmospheric sector is branch-dependent:
+\[
+\sin^2\theta_{23}\simeq0.4816,\quad 0.5004,\quad 0.5192
+\]
+for the preferred lower, central, and upper branches.  The associated CP
+branches are near \(\delta_{CP}/\pi\simeq0.53\) and \(1.47\), with the same
+claim boundary as above.
+
+\section{Charged-Lepton Amplitude Geometry}
+
+Let
+\[
+a_\ell=(\sqrt{m_e},\sqrt{m_\mu},\sqrt{m_\tau}).
+\]
+The charged-lepton block uses Koide amplitude balance,
+\[
+\boxed{\|P_Da_\ell\|=\|P_Sa_\ell\|,}
+\]
+equivalently
+\[
+\boxed{
+Q_\ell=
+\frac{m_e+m_\mu+m_\tau}
+{(\sqrt{m_e}+\sqrt{m_\mu}+\sqrt{m_\tau})^2}
+=\frac{2}{3}.}
+\]
+The split-angle lock is
+\[
+\boxed{\phi_\ell=-\frac{2}{9}\quad \mathrm{mod}\;\frac{2\pi}{3}.}
+\]
+The reference implementation returns
+\[
+m_\mu/m_e\simeq206.770,\qquad
+m_\tau/m_\mu\simeq16.818.
+\]
+The Koide relation is a known empirical mass relation in flavor physics
+\cite{Koide1981}; the Tau Core statement here is only that the supplied
+candidate reads it as a closure-amplitude balance.
+
+\section{Dirac/Majorana and CKM Status}
+
+Tau inversion maps \(S\mapsto S\) and \(A\mapsto -A\), so strict Majorana
+identity is not obtained directly.  A hidden permutation satisfies
+\[
+P_{23}SP_{23}^{T}=S,\qquad
+P_{23}AP_{23}^{T}=-A,
+\]
+and therefore
+\[
+\mathcal{I}_\tau G_\nu=P_{23}G_\nu P_{23}^{T}.
+\]
+If hidden mode permutations are gauge-equivalent, the candidate is
+``orbit-Majorana'' and gives
+\[
+m_{\beta\beta}\simeq1.5\text{--}3.7\,\mathrm{meV}.
+\]
+This is conditional.  The CKM sector remains toy-level, with
+\[
+\lambda_q^{(0)}=\frac{2}{9},\qquad A_q=\frac{5}{6},\qquad B_q=\frac{1}{3},
+\qquad \delta_q=\frac{3\pi}{8}.
+\]
+No full quark-mass or CKM derivation is claimed.
+
+\section{Two-Component Propagation Candidate}
+
+The frozen propagation candidate is
+\[
+K^\tau=K^\tau_{\mathrm{orient}}+K^\tau_{\mathrm{curv}},
+\]
+with
+\[
+K^\tau_{\mathrm{orient}}
+=s_{\nu/\bar{\nu}}\epsilon_{-1}
+\left(\frac{L}{L_0}\right)
+\left(\frac{E}{E_0}\right)^{-1}T_\tau,
+\]
+and
+\[
+K^\tau_{\mathrm{curv}}
+=\epsilon_2
+\left(\frac{L}{L_0}\right)
+\left(\frac{E}{E_0}\right)^2T_\tau,
+\qquad
+T_\tau=U\diag(-1,0,+1)U^\dagger.
+\]
+The frozen toy values are
+\[
+\epsilon_{-1}=0.02,\qquad \epsilon_2=0.04.
+\]
+This is toy-level.  A real test would require public or simulated
+long-baseline likelihoods and explicit standard/NSI/systematic absorption
+controls.
+
+\section{Falsification Gates}
+
+The minimal model is strongly challenged by confirmed inverted ordering,
+\(\Sigma m_\nu>0.10\,\mathrm{eV}\) in robust physically prior-aware cosmology,
+\(m_{\beta\beta}>20\,\mathrm{meV}\) under otherwise minimal-normal-compatible
+assumptions, stable CP-conserving \(\delta_{CP}\), stable deviations of
+\(\sin^2\theta_{13}\) or \(\sin^2\theta_{12}\) from the locked values,
+\(\sin^2\theta_{23}<0.43\) or \(>0.57\), or full long-baseline likelihoods that
+absorb the propagation candidate into standard plus NSI plus systematic
+nuisances.
+
+\section{Reproducibility}
+
+The repository includes a reference implementation:
+\[
+\texttt{scripts/tc\_flavor\_v1\_1\_reference.py}.
+\]
+It reproduces the mass-splitting ratio, PMNS branch table, Koide value, and CKM
+toy numbers.  The frozen prediction table is stored at
+\[
+\texttt{data/derived/tc\_flavor\_v1\_1/prediction\_table.csv}.
+\]
+The full package is rebuilt with
+\[
+\texttt{python scripts/reproduce.py}.
+\]
+
+\section{Conclusion}
+
+TC-FLAVOR v1.1 is a compact flavor-sector Tau Core candidate.  It is strongest
+as an internally reproducible algebraic structure: a neutrino \(3:8\) lock,
+PMNS readout-misalignment pattern, charged-lepton amplitude balance, and
+explicit falsification gates.  It remains speculative.  The next finite action
+is not to promote the model as established physics, but to test the propagation
+candidate against real or quasi-real long-baseline likelihood machinery and to
+decide whether the CKM/quark sector can be upgraded beyond toy status.
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}
