@@ -49,7 +49,7 @@ establish the propagation residual in real data.  Standard neutrino-fit
 references such as NuFIT and the Particle Data Group provide experimental
 context, not proof of the Tau Core interpretation \cite{Esteban2024NuFIT60,PDG2024}.
 
-\begin{table}[h]
+\begin{table}[htbp]
 \centering
 \begin{tabular}{p{0.24\linewidth}p{0.66\linewidth}}
 \toprule
@@ -70,6 +70,75 @@ or proof of Tau Core. \\
 \end{tabular}
 \caption{Claim-boundary levels used throughout the Paper 15 package.}
 \end{table}
+
+\section{Related Work and Positioning}
+
+The Standard Model treats charged-fermion masses, neutrino masses, and mixing
+matrices as parameters of the low-energy theory rather than as quantities
+predicted from a known deeper flavor principle.  The resulting flavor problem
+has motivated texture models, discrete flavor symmetries, anarchy scenarios,
+mass relations, and geometric constructions.  Tribimaximal mixing
+\cite{Harrison2002TriBimaximal}, discrete symmetry models
+\cite{Altarelli2010Discrete,King2013Neutrino}, and neutrino mixing anarchy
+\cite{deGouveaMurayama2012Anarchy} are useful comparison classes because they
+show three different philosophies: exact pattern first, symmetry first, and
+statistical typicality first.
+
+TC-FLAVOR is different in emphasis.  It does not propose a complete flavor
+group, and it does not claim that the Standard Model parameters have been
+derived from first principles.  Instead it freezes a compact Tau Core
+closure/readout grammar and asks whether several flavor facts can be organized
+by the same small set of role counts, orientation channels, and readout-frame
+misalignments.  In this sense it is closest to a constrained texture grammar,
+but with an explicit Tau-side interpretation:
+\[
+\text{pre-readout closure roles}
+\rightarrow
+\text{sector readout frames}
+\rightarrow
+\text{observable flavor data}.
+\]
+
+The charged-lepton block is also adjacent to the Koide literature
+\cite{Koide1981,Sumino2009Koide}.  This paper does not claim to solve the
+Koide problem.  It records a Tau-readable amplitude-balance interpretation and
+keeps the required source-selection theorem open.  Similarly, the CKM block is
+included only as a toy hierarchy grammar, not as a replacement for quark flavor
+model building.
+
+\section{Assumption and Status Ledger}
+
+The following ledger is used to prevent overpromotion of the model.
+
+\begin{longtable}{p{0.30\linewidth}p{0.26\linewidth}p{0.34\linewidth}}
+\toprule
+Item & Status & Meaning in this paper \\
+\midrule
+\endhead
+Tau closure/readout view & framework assumption & Flavor is treated as a
+readout of a deeper closure morphology. \\
+Three-flavor carrier & ansatz & The branch uses a three-mode flavor carrier;
+this is not derived from the bare Tau base here. \\
+Active counts \(3,8,9,48\) & candidate role counts & Used as protected
+channel counts inside the frozen package. \\
+Closure-density balance \(A_i/d_i\) & structural ansatz & Selected as the
+invariant whose cancellation fixes ratios. \\
+\(G_\nu=bS+cA\) & sector ansatz & Minimal two-channel neutrino generator. \\
+\(b/c=-3/8\) & derived inside ansatz & Follows from the declared \(3:8\)
+closure-density balance. \\
+\(\Delta m^2\) ratio & derived inside ansatz & Follows from the frozen
+spectrum convention. \\
+PMNS formula & readout-map candidate & Reproducible matrix construction, not
+yet a theorem from the bare Tau base. \\
+Koide balance & imported empirical/geometric lock & Given a Tau-readable
+amplitude interpretation, not derived here. \\
+Orbit-Majorana branch & conditional interpretation & Requires hidden
+permutation equivalence. \\
+Propagation residual & toy candidate & Requires real likelihood-level tests. \\
+NuFIT comparison & compatibility screen & Context only, not validation. \\
+\bottomrule
+\caption{Status ledger for the TC-FLAVOR v1.1 components.}
+\end{longtable}
 
 \section{Meta-Principles}
 
@@ -158,6 +227,30 @@ branch ansatz.
 This paper fills the algebraic middle of the chain and leaves these upstream
 obligations explicit.
 
+\begin{figure}[htbp]
+\centering
+\fbox{\begin{minipage}{0.92\linewidth}
+\centering
+\[
+\begin{array}{c}
+\text{Tau closure roles}\\[2mm]
+\Downarrow\\[1mm]
+\text{active counts }(3,8,9,48)\\[2mm]
+\Downarrow\\[1mm]
+\text{closure-density balance }A_i/d_i\\[2mm]
+\Downarrow\\[1mm]
+G_\nu=-3S+8A,\quad R_\ell^\dagger R_\nu,\quad
+\|P_Da_\ell\|=\|P_Sa_\ell\|\\[2mm]
+\Downarrow\\[1mm]
+\text{mass ratios, PMNS angles, charged-lepton geometry, test gates}
+\end{array}
+\]
+\end{minipage}}
+\caption{Internal derivation flow.  The middle arrows are algebraic inside the
+frozen ansatz; the first arrow from bare Tau base to selected flavor roles is
+an open source-selection obligation.}
+\end{figure}
+
 \section{Neutrino 3:8 Lock}
 
 Define
@@ -214,6 +307,48 @@ The branch is intentionally sharp: confirmed inverted ordering would directly
 challenge the minimal TC-FLAVOR v1.1 neutrino block.  This is a useful feature
 of the candidate, because it makes the flavor route more falsifiable than a
 purely adjustable texture model.
+
+\subsection{Why the \(S\) and \(A\) Channels Are Minimal}
+
+The matrix \(S\) is the minimal connected democratic exchange channel on three
+flavor labels: each flavor talks to the other two with the same real weight,
+and no diagonal self-weight is inserted.  It is therefore the simplest
+off-diagonal carrier for a three-family closure relation.
+
+The matrix \(A\) is Hermitian because it is \(i\) times a real antisymmetric
+matrix.  It carries orientation rather than democratic exchange.  In ordinary
+linear-algebra terms, it is a minimal cyclic orientation channel on three
+labels.  In Tau Core language, it is used as a readout-side trace of an
+oriented closure response: it changes sign under orientation reversal while
+the democratic exchange channel does not.
+
+The numbers \(3\) and \(8\) should not be confused with the matrix sizes of
+\(S\) and \(A\).  They are role counts in the closure grammar.  The count \(3\)
+is the active family carrier count, while \(8=3^2-1\) is the traceless
+orientation/operator count naturally available once a three-state readout
+carrier is used.  This resembles the familiar traceless \(3\times3\) operator
+count, but the claim here is weaker: TC-FLAVOR uses it as a candidate
+Tau-closure role count, not as a proof that the Standard Model flavor sector is
+literally an \(SU(3)\) gauge sector.
+
+\begin{figure}[htbp]
+\centering
+\fbox{\begin{minipage}{0.92\linewidth}
+\centering
+\[
+\begin{array}{ccc}
+\text{family carrier} & & \text{traceless orientation carrier}\\
+d_S=3 & & d_A=8\\[1mm]
+\frac{b}{3} & + & \frac{c}{8}=0\\[1mm]
+\multicolumn{3}{c}{\Downarrow}\\[1mm]
+\multicolumn{3}{c}{b/c=-3/8,\qquad G_\nu=-3S+8A}
+\end{array}
+\]
+\end{minipage}}
+\caption{The \(3:8\) lock is a closure-density cancellation.  The cancellation
+fixes a ratio; it does not by itself prove that the Tau base must select this
+carrier.}
+\end{figure}
 
 \subsection{Internal Proposition}
 
@@ -299,7 +434,7 @@ for the preferred lower, central, and upper branches.  The associated CP
 branches are near \(\delta_{CP}/\pi\simeq0.53\) and \(1.47\), with the same
 claim boundary as above.
 
-\begin{table}[h]
+\begin{table}[htbp]
 \centering
 \begin{tabular}{rrrr}
 \toprule
@@ -358,6 +493,44 @@ observables are reproducible.  The deeper Tau-side derivation of the leakage
 operators and the \(48\)-channel charged-lepton denominator remains an open
 selection problem.
 
+\subsection{Leading-Order Angle Logic}
+
+The PMNS formula can be understood without treating every entry as a fit
+parameter.  Before the charged-lepton leakage rotations, the rightmost
+neutrino-sector rotation gives
+\[
+\sin\theta_\tau=\frac{3}{8\sqrt2}.
+\]
+Because the first row of the tribimaximal frame \(U_0\) has
+\((U_0)_{e2}=1/\sqrt3\) and \((U_0)_{e3}=0\), the leading reactor angle is
+\[
+|U_{e3}|^2
+\simeq
+\frac{1}{3}\sin^2\theta_\tau
+=
+\frac{1}{3}\frac{9}{128}
+=
+\frac{3}{128}
+\simeq0.02344.
+\]
+The small charged-lepton leakage \(R_{12}(-1/48)\) shifts this to the frozen
+reference value
+\[
+\sin^2\theta_{13}\simeq0.022663.
+\]
+Thus the reactor angle is not independently chosen: it is a readout of the
+same \(3:8\) closure ratio, with a small charged-lepton-frame correction.
+
+Similarly, the solar angle remains close to the tribimaximal value \(1/3\), but
+is pulled to
+\[
+\sin^2\theta_{12}\simeq0.303890
+\]
+by the same charged-lepton leakage.  The atmospheric and CP values are not
+single numbers because the \(R_{23}(-n_{\mu\tau}/48)\) branch leaves a finite
+octant ladder.  This is why \(\theta_{13}\) and \(\theta_{12}\) are locked more
+tightly than \(\theta_{23}\) in this candidate.
+
 \section{Charged-Lepton Amplitude Geometry}
 
 Let
@@ -389,6 +562,45 @@ The Koide relation is a known empirical mass relation in flavor physics
 \cite{Koide1981}; the Tau Core statement here is only that the supplied
 candidate reads it as a closure-amplitude balance.
 
+\subsection{Amplitude-Balance Proof of Koide Form}
+
+Let \(e_D=(1,1,1)/\sqrt3\) and decompose
+\[
+a_\ell=a_D+a_S,\qquad a_D=P_Da_\ell,\qquad a_S=P_Sa_\ell,
+\]
+where \(P_D\) projects onto the democratic line and \(P_S\) projects onto the
+orthogonal split plane.  Since the two components are orthogonal,
+\[
+\|a_\ell\|^2=\|a_D\|^2+\|a_S\|^2.
+\]
+Also,
+\[
+\sqrt{m_e}+\sqrt{m_\mu}+\sqrt{m_\tau}
+=\sqrt3\,\langle e_D,a_\ell\rangle,
+\]
+so
+\[
+\left(\sqrt{m_e}+\sqrt{m_\mu}+\sqrt{m_\tau}\right)^2
+=3\|a_D\|^2.
+\]
+If the charged-lepton amplitudes satisfy the balance condition
+\[
+\|a_D\|=\|a_S\|,
+\]
+then
+\[
+Q_\ell
+=
+\frac{\|a_\ell\|^2}
+{\left(\sqrt{m_e}+\sqrt{m_\mu}+\sqrt{m_\tau}\right)^2}
+=
+\frac{2\|a_D\|^2}{3\|a_D\|^2}
+=\frac23.
+\]
+Thus Koide's numerical form follows from equal democratic and split-plane
+amplitude norm.  What remains open is the Tau-side reason for selecting this
+equal-norm condition and the angle \(\phi_\ell=-2/9\).
+
 In the reference calculation, the split-plane construction sorts the squared
 amplitudes and returns
 \[
@@ -415,7 +627,21 @@ If hidden mode permutations are gauge-equivalent, the candidate is
 \[
 m_{\beta\beta}\simeq1.5\text{--}3.7\,\mathrm{meV}.
 \]
-This is conditional.  The CKM sector remains toy-level, with
+This is conditional.  The required additional statement is not a numerical
+fit, but a Tau-side equivalence:
+\[
+P_{23}\sim_{\mathrm{hidden\;gauge}}\mathrm{id}
+\quad\text{on the relevant neutrino closure orbit.}
+\]
+If this equivalence is not available, the strict Majorana interpretation fails
+for the minimal \(S/A\) generator.  If it is available, the sign flip of the
+oriented channel is not a physical distinction but an orbit representative
+change.  This is why the paper uses the deliberately cautious term
+orbit-Majorana.
+
+\subsection{Quark Toy Grammar}
+
+The CKM sector remains toy-level, with
 \[
 \lambda_q^{(0)}=\frac{2}{9},\qquad A_q=\frac{5}{6},\qquad B_q=\frac{1}{3},
 \qquad \delta_q=\frac{3\pi}{8}.
@@ -432,6 +658,11 @@ J_q\simeq3.0\times10^{-5}.
 These values are included because they make the flavor candidate testable as a
 hierarchical texture grammar, not because the quark sector is solved.  The
 quark-mass problem, running/matching, and non-toy CKM closure remain open.
+
+The Jarlskog invariant \cite{Jarlskog1985} is useful here only as a standard
+way to summarize CP-violating quark-mixing area.  The fact that the toy block
+lands near the observed hierarchy is interesting, but it is not yet a Tau Core
+derivation of CKM physics.
 
 \section{Two-Component Propagation Candidate}
 
@@ -462,6 +693,16 @@ The frozen toy values are
 This is toy-level.  A real test would require public or simulated
 long-baseline likelihoods and explicit standard/NSI/systematic absorption
 controls.
+
+The two energy powers have a limited interpretation.  The \(E^{-1}\) term has
+the same scaling as phase accumulation in standard oscillation kinematics,
+while the \(E^2\) term is a high-energy curvature-like deformation candidate.
+This does not mean that TC-FLAVOR has derived a new matter potential or a new
+dispersion law.  It only means that the frozen residual grammar separates a
+phase-like component from a curvature-like component and assigns them opposite
+test roles.  Standard matter effects such as the Wolfenstein mechanism
+\cite{Wolfenstein1978} are therefore controls, not automatically evidence for
+the Tau candidate.
 
 The supplied package reports reduced toy stress tests against standard refits,
 NSI-like toy refits, energy-smearing, energy-scale nuisance, and flux/background
@@ -514,6 +755,59 @@ A high-compatibility future pattern would include:
 standard/NSI/systematic controls.
 \end{itemize}
 
+\subsection{Failure-Mode Map}
+
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{p{0.31\linewidth}p{0.52\linewidth}}
+\toprule
+Observed or derived failure & Consequence for TC-FLAVOR v1.1 \\
+\midrule
+Confirmed inverted ordering & Minimal \(G_\nu=-3S+8A\) mass branch fails. \\
+\(\sin^2\theta_{13}\) far from \(0.022663\) & Reactor-angle readout from the
+\(3:8\) orientation leakage fails. \\
+\(\sin^2\theta_{12}\) far from \(0.303890\) & Charged-lepton leakage around
+the tribimaximal frame fails. \\
+\(\theta_{23}\) outside branch envelope & Finite \(n_{\mu\tau}/48\) octant
+ladder fails. \\
+Stable CP conservation & Oriented \(A_\pm\) readout branch fails. \\
+\(m_{\beta\beta}>20\,\mathrm{meV}\) with otherwise minimal NO data &
+Orbit-Majorana minimal estimate fails. \\
+Propagation residual fully absorbed by standard, NSI, and nuisance controls &
+Only the propagation candidate fails; the algebraic flavor lock is not
+automatically refuted. \\
+Quark data require incompatible hierarchy & CKM toy grammar fails; neutrino
+and charged-lepton locks remain separately testable. \\
+\bottomrule
+\end{tabular}
+\caption{Failure-mode map.  The paper distinguishes local failure of a branch
+from failure of the whole Tau Core programme.}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\fbox{\begin{minipage}{0.92\linewidth}
+\centering
+\[
+\begin{array}{c}
+\text{green: locked values survive present tests}\\[1mm]
+\Downarrow\\[1mm]
+\text{yellow: nonminimal perturbation or branch choice required}\\[1mm]
+\Downarrow\\[1mm]
+\text{red: minimal TC-FLAVOR v1.1 block fails}\\[1mm]
+\Downarrow\\[1mm]
+\text{global refutation only if the shared closure/readout grammar fails}
+\end{array}
+\]
+\end{minipage}}
+\caption{Falsification ladder.  A failed propagation toy does not by itself
+refute the neutrino \(3:8\) algebra; a failed locked reactor or ordering
+prediction is much more severe for the minimal flavor block.}
+\end{figure}
+
+\clearpage
+
 \section{Frozen Prediction Table}
 
 \begin{longtable}{p{0.42\linewidth}p{0.25\linewidth}p{0.23\linewidth}}
@@ -555,7 +849,7 @@ Ref.~\cite{Esteban2024NuFIT60}.  The NuFIT table gives, for normal ordering,
 \(\Delta m^2_{21}=7.49\times10^{-5}\,\mathrm{eV}^2\), and
 \(\Delta m^2_{3\ell}=2.513\times10^{-3}\,\mathrm{eV}^2\) as best-fit values.
 
-\begin{table}[h]
+\begin{table}[htbp]
 \centering
 \small
 \begin{tabular}{p{0.24\linewidth}p{0.22\linewidth}p{0.30\linewidth}p{0.14\linewidth}}
@@ -631,6 +925,51 @@ long-baseline likelihood test with frozen nuisance handling.  A positive toy
 stress test is not enough.  The correct next gate is a source-frozen
 DUNE/T2K/NOvA-style likelihood comparison against standard, NSI-like, and
 systematic-absorption controls.
+
+\section{Connection to the Tau Core Theory Architecture}
+
+In the broader Tau Core architecture, the base description is not assumed to
+already contain spacetime particles, clocks, or Standard Model fields.  The
+working picture is:
+\[
+\text{Tau base field}
+\;+\;
+\text{morphological seed}
+\rightarrow
+\text{stable morphology}
+\rightarrow
+\text{sector readouts}.
+\]
+TC-FLAVOR should be placed at the last two arrows of this chain.  It proposes a
+flavor-sector morphology candidate and a set of readout maps from that
+morphology to neutrino and charged-lepton observables.  It does not yet derive
+the morphology from the bare Tau base field.
+
+The role of the oriented \(A\) channel is especially important for the current
+Tau Core theory.  It gives a concrete example of how a 4D quantum/flavor
+quantity can depend on orientation and phase, not merely on scalar amplitude.
+This is aligned with the Tau Core idea that complex phase can be a readout of
+an oriented cyclic response rather than a primitive object placed at the base.
+However, Paper 15 uses this only as a sector model.  A full Tau derivation would
+need a typed operator \(J_\tau\) or equivalent orientation structure with
+\[
+J_\tau^2=-1
+\]
+on the relevant readout carrier, and a proof that the flavor \(A\) channel is
+its three-family projection.
+
+Thus the theory-level contribution of this paper is not that it solves all
+flavor physics.  Its contribution is narrower and more useful:
+\begin{enumerate}
+\item it supplies an explicit candidate for a shared flavor morphology;
+\item it shows that the same \(3:8\) role grammar reaches the neutrino mass
+ratio and PMNS leakage angle;
+\item it expresses the charged-lepton Koide relation as amplitude balance;
+\item it identifies which missing Tau-side source-selection theorems are
+needed before promotion.
+\end{enumerate}
+This makes the paper a bridge between the abstract Tau Core morphology/readout
+programme and a concrete particle-flavor testbed.
 
 \section{Reproducibility}
 
