@@ -111,6 +111,53 @@ This parallels the common Tau Core pattern used elsewhere in the programme:
 source-side morphology is first selected in a pre-readout domain, and sector
 observables appear only after a typed readout map is supplied.
 
+\section{Tau-Side Derivation Chain}
+
+The TC-FLAVOR v1.1 package is best read as a bounded derivation chain, not as a
+complete theory of flavor.  The chain is:
+\[
+\begin{aligned}
+&\text{Tau closure roles}\\
+&\quad \longrightarrow
+   \text{active channel dimensions}\\
+&\quad \longrightarrow
+   \text{orientation/traceless closure balance}\\
+&\quad \longrightarrow
+   \text{sector generator }G_\nu\\
+&\quad \longrightarrow
+   \text{closure spectrum and readout-basis misalignment}\\
+&\quad \longrightarrow
+   \text{4D flavor observables}.
+\end{aligned}
+\]
+Each arrow has a different status.  The algebraic arrows after the declaration
+of the active channel counts are reproducible inside the model.  The upstream
+arrow from bare Tau base to the flavor closure roles is not yet derived.  Thus
+the paper should be read as:
+\[
+\text{if the TC-FLAVOR closure grammar is selected, then the listed outputs follow},
+\]
+not as:
+\[
+B_\tau^{\mathrm{base}}\Rightarrow \text{Standard Model flavor}.
+\]
+
+For clarity, the internal proof obligations are separated as follows:
+\begin{enumerate}
+\item \emph{Role-counting obligation:} justify why the minimal flavor readout
+uses a three-mode closure carrier and an eight-dimensional traceless
+orientation channel.
+\item \emph{Balance obligation:} justify why closure density \(A_i/d_i\), not
+raw amplitude \(A_i\), is the selected invariant.
+\item \emph{Readout obligation:} justify why the observed PMNS matrix should be
+read as a charged-lepton/neutrino basis mismatch.
+\item \emph{Selection obligation:} derive the charged-lepton split angle and
+Koide balance from Tau-side source selection rather than imposing them as a
+branch ansatz.
+\end{enumerate}
+This paper fills the algebraic middle of the chain and leaves these upstream
+obligations explicit.
+
 \section{Neutrino 3:8 Lock}
 
 Define
@@ -167,6 +214,54 @@ The branch is intentionally sharp: confirmed inverted ordering would directly
 challenge the minimal TC-FLAVOR v1.1 neutrino block.  This is a useful feature
 of the candidate, because it makes the flavor route more falsifiable than a
 purely adjustable texture model.
+
+\subsection{Internal Proposition}
+
+\textbf{Proposition.}
+Assume the TC-FLAVOR two-channel neutrino ansatz \(G_\nu=bS+cA\), where \(S\)
+is the democratic off-diagonal channel and \(A\) is the traceless oriented
+channel above.  If closure-channel balance uses active dimensions \(3\) and
+\(8\), then the coefficient ratio is fixed to \(b/c=-3/8\).  Under the frozen
+integer normalization \(c=8\), this gives \(G_\nu=-3S+8A\).
+
+\textbf{Proof.}
+The closure balance equation is
+\[
+\frac{b}{3}+\frac{c}{8}=0.
+\]
+Multiplying by \(24\) gives
+\[
+8b+3c=0,
+\]
+and hence
+\[
+\frac{b}{c}=-\frac{3}{8}.
+\]
+Choosing the primitive integer representative with \(c=8\) gives
+\[
+b=-3,\qquad G_\nu=-3S+8A.
+\]
+This proves the lock inside the declared closure-channel ansatz.  It does not
+prove that the ansatz itself follows from the bare Tau base.
+
+\textbf{Spectrum check.}
+The reference implementation diagonalizes the Hermitian matrix \(G_\nu\) and
+obtains
+\[
+\lambda=(3-8\sqrt3,\,-6,\,3+8\sqrt3).
+\]
+With the minimal closure-mass convention
+\[
+m_i^2\propto(\lambda_i-\lambda_1)^2,
+\]
+the ratio becomes
+\[
+\frac{(-6-(3-8\sqrt3))^2}
+{(3+8\sqrt3-(3-8\sqrt3))^2}
+=
+\frac{(8\sqrt3-9)^2}{(16\sqrt3)^2}.
+\]
+This is the algebraic origin of the quoted \(0.030709\) number.
 
 \section{PMNS as Readout Misalignment}
 
@@ -228,6 +323,40 @@ The branch table should not be read as a fit table.  The integer
 frozen ansatz.  The model is therefore vulnerable to future global-fit
 stabilization of \(\theta_{23}\) outside the stated branch envelope, or to a
 stable CP-conserving \(\delta_{CP}\) result.
+
+\subsection{Construction Audit}
+
+The PMNS construction has three moving pieces:
+\[
+U_{\mathrm{PMNS}}^{\TC}
+=
+\underbrace{R_{23}\!\left(-\frac{n_{\mu\tau}}{48}\right)
+R_{12}\!\left(-\frac{1}{48}\right)}_{\text{charged-lepton readout leakage}}
+\underbrace{U_0}_{\text{zeroth-order flavor frame}}
+\underbrace{R_{23}\!\left(\arcsin\frac{3}{8\sqrt2},\pm\frac{\pi}{2}\right)}
+_{\text{neutrino orientation leakage}}.
+\]
+The interpretation is deliberately readout-sided.  The model does not claim
+that the PMNS matrix is a primitive Tau object.  Instead:
+\[
+R_\ell,\;R_\nu
+\quad\text{are sector readout frames, and}\quad
+U_{\mathrm{PMNS}}=R_\ell^\dagger R_\nu.
+\]
+The small charged-lepton leakage angle \(1/48\) uses the same
+\(2\cdot3\cdot8\) role-counting logic as the flavor closure package.  The
+neutrino-side angle
+\[
+\arcsin\frac{3}{8\sqrt2}
+\]
+uses the same \(3:8\) lock, now projected into a two-state orientation leakage
+plane.  This is why the PMNS block is not independent of the \(3:8\) neutrino
+lock.  It is a second readout use of the same closure grammar.
+
+The proof status is conditional.  The matrix multiplication and resulting
+observables are reproducible.  The deeper Tau-side derivation of the leakage
+operators and the \(48\)-channel charged-lepton denominator remains an open
+selection problem.
 
 \section{Charged-Lepton Amplitude Geometry}
 
@@ -414,6 +543,94 @@ Propagation \(\epsilon_2\) & 0.04 & toy candidate \\
 \caption{Machine-readable counterpart:
 \texttt{data/derived/tc\_flavor\_v1\_1/prediction\_table.csv}.}
 \end{longtable}
+
+\section{Comparison with Current Oscillation Fits}
+
+This section is included to make the prediction freeze falsifiable, not to
+claim validation.  As a current literature snapshot, we compare to NuFIT 6.0
+normal-ordering values using the IC24+Super-K atmospheric table reported in
+Ref.~\cite{Esteban2024NuFIT60}.  The NuFIT table gives, for normal ordering,
+\(\sin^2\theta_{12}=0.308\), \(\sin^2\theta_{13}=0.02215\),
+\(\sin^2\theta_{23}=0.470\), \(\delta_{CP}=212^\circ\),
+\(\Delta m^2_{21}=7.49\times10^{-5}\,\mathrm{eV}^2\), and
+\(\Delta m^2_{3\ell}=2.513\times10^{-3}\,\mathrm{eV}^2\) as best-fit values.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{p{0.24\linewidth}p{0.22\linewidth}p{0.30\linewidth}p{0.14\linewidth}}
+\toprule
+Observable & TC-FLAVOR v1.1 & NuFIT 6.0 NO snapshot & Status \\
+\midrule
+\(\Delta m^2_{21}/\Delta m^2_{31}\) & 0.030709 & \(\sim0.0298\) from bfp ratio & close, not a fit \\
+\(\sin^2\theta_{13}\) & 0.022663 & 0.02215; \(3\sigma:0.02030\text{--}0.02388\) & inside range \\
+\(\sin^2\theta_{12}\) & 0.303890 & 0.308; \(3\sigma:0.275\text{--}0.345\) & inside range \\
+\(\sin^2\theta_{23}\) & 0.4816 / 0.5004 / 0.5192 & 0.470; \(3\sigma:0.435\text{--}0.585\) & branch-compatible \\
+\(\delta_{CP}\) & \(\sim95.6^\circ\) or \(\sim264.4^\circ\) & \(212^\circ\); broad/non-Gaussian & inconclusive \\
+Ordering & normal & NO mildly preferred in IC24+SK table & compatible, not decisive \\
+\bottomrule
+\end{tabular}
+\caption{Current-fit comparison.  The right column is a compatibility screen,
+not a likelihood analysis.}
+\end{table}
+
+The comparison has two implications.  First, the locked solar and reactor
+angles are in the broad current allowed ranges.  Second, the atmospheric and
+CP sector should not be overinterpreted: present global fits have octant and CP
+structure, and a true paper-level validation would require a likelihood-level
+comparison rather than a table lookup.
+
+\section{Open Proof Obligations}
+
+The final-paper version should keep the following obligations visible.
+
+\subsection{Bare Tau Origin}
+
+The present work does not prove
+\[
+B_\tau^{\mathrm{base}}\Rightarrow
+\text{TC-FLAVOR-M1/M2}.
+\]
+The next theory-level step is to derive, or explicitly assume, a Tau-side
+selection rule that makes closure density \(A_i/d_i\) the protected invariant.
+
+\subsection{Flavor Carrier and Null Policy}
+
+A full Tau-side flavor proof would need a typed flavor carrier
+\[
+\mathcal{F}_\tau
+\]
+with a declared null/gauge policy and a proof that the three-flavor readout
+survives quotienting.  Without this, the \(3\) and \(8\) channel counts remain
+candidate role counts, not universal derivations.
+
+\subsection{Charged-Lepton Selection}
+
+The Koide/split-angle block is internally reproducible, but the present paper
+does not derive
+\[
+\phi_\ell=-\frac{2}{9}
+\]
+from a Tau-side source principle.  A stronger paper would need a source
+selection theorem explaining why this split angle, rather than a nearby value,
+is selected.
+
+\subsection{Quark and Running Sector}
+
+The CKM block remains toy-level.  A full flavor paper would need:
+\[
+\text{quark masses}+\text{CKM hierarchy}+\text{scale running/matching}.
+\]
+Until then, the quark sector should be described as a texture grammar, not as
+a derivation.
+
+\subsection{Propagation Candidate}
+
+The propagation residual can only be promoted after a real or quasi-real
+long-baseline likelihood test with frozen nuisance handling.  A positive toy
+stress test is not enough.  The correct next gate is a source-frozen
+DUNE/T2K/NOvA-style likelihood comparison against standard, NSI-like, and
+systematic-absorption controls.
 
 \section{Reproducibility}
 
