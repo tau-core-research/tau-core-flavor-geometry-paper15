@@ -11,8 +11,7 @@
 \usepackage{hyperref}
 
 \title{Tau Core Flavor Geometry v1.1:\\
-A 3:8 Neutrino Lock, Charged-Lepton Amplitude Balance,\\
-and a Two-Component Propagation Candidate}
+A 3:8 Neutrino Lock and Finite PMNS Readout Ansatz}
 \author{Tau Core Research}
 \date{July 2026}
 
@@ -80,6 +79,9 @@ and a Two-Component Propagation Candidate}
 
 \begin{document}
 \maketitle
+\begin{center}
+\small\emph{with charged-lepton amplitude balance and toy propagation targets}
+\end{center}
 
 \begin{abstract}
 We record a frozen Tau Core flavor-geometry candidate in which fermion flavor
@@ -110,7 +112,7 @@ constrained flavor-geometry ansatz with sharp observables, not a complete
 derivation of neutrino flavor from the bare Tau base.
 \end{abstract}
 
-\section{Scope and Claim Boundary}
+\section{Scope, Claim Boundary, and Prediction Freeze}
 
 This manuscript packages the supplied TC-FLAVOR v1.1 technical note into a
 reproducible Paper 15 repository.  It should be read as a speculative internal
@@ -149,6 +151,34 @@ or proof of Tau Core. \\
 \bottomrule
 \end{tabular}
 \caption{Claim-boundary levels used throughout the Paper 15 package.}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{0.96\linewidth}{p{0.29\linewidth}p{0.27\linewidth}Y}
+\toprule
+Claim item & Status & Dependency \\
+\midrule
+\(I(A,d)=A/d\) & conditional theorem &
+Linearity, refinement invariance, and single-channel normalization. \\
+Minimal \(3:8\) count & conditional lemma &
+Minimal non-null oriented closed flavor seed with protected quotient survival. \\
+\(\Delta m^2_{21}/\Delta m^2_{31}=0.030709\) & internal theorem &
+\(G_\nu=-3S+8A\) and squared closure-gap mass convention. \\
+\(\sin^2\theta_{13},\sin^2\theta_{12}\) & frozen readout candidate &
+Finite leakage rules and the \(3:8\) orientation angle. \\
+\(\Sigma m_\nu,m_\beta,m_{\beta\beta}\) & calibrated/conditional output &
+External atmospheric scale; Majorana entry also needs orbit-phase assumption. \\
+Koide block & companion amplitude-balance block &
+Tau-readable reformulation, not a solved charged-lepton origin theorem. \\
+CKM and propagation & toy targets &
+Not used as central evidence for the neutrino lock. \\
+\bottomrule
+\end{tabularx}
+\caption{Claim-status ledger.  The table separates theorems inside declared
+assumptions from ansatz choices, calibrations, and future test targets.}
+\label{tab:claim-status-ledger}
 \end{table}
 
 \section{Related Work and Positioning}
@@ -507,6 +537,98 @@ the ratio becomes
 \]
 This is the algebraic origin of the quoted \(0.030709\) number.
 
+\subsection{Squared Closure-Gap Mass Convention}
+
+The spectrum calculation uses
+\[
+m_i^2\propto(\lambda_i-\lambda_1)^2.
+\]
+This is a convention inside the frozen TC-FLAVOR model, but it is not an
+arbitrary dimensional mass assignment.  The direct oscillation observables are
+mass-squared differences, while the closure generator \(G_\nu\) supplies a
+scale-free signed gap spectrum.  Taking the lightest branch \(\lambda_1\) as
+the null reference and mapping signed closure gaps to positive squared masses
+is therefore the minimal way to compare the generator spectrum with oscillation
+data without adding a second continuous spectral map.
+
+The convention has three built-in restrictions.  First, it fixes the lightest
+minimal branch at \(m_1=0\) before external scale calibration.  Second, it
+keeps the mass-ratio prediction dimensionless and independent of the absolute
+atmospheric scale.  Third, it makes alternative spectral maps testable: a map
+such as \(m_i\propto|\lambda_i-\lambda_1|\), a nonzero affine offset, or a
+non-quadratic power would be a different model and must be ablated against the
+same oscillation screens.  The present paper therefore treats the squared-gap
+rule as a frozen spectral convention required by the v1.1 prediction ledger,
+not as a proved universal Tau-side mass theorem.
+
+\section{Ablation and Neighbor-Grammar Stress Test}
+
+The \(3:8\) branch should not merely work in isolation; nearby grammars should
+be visibly worse under the same frozen readout rules.  We therefore include a
+small neighbor-model stress test.  It changes only the channel-count ratio in
+\[
+G_\nu^{(p:q)}=-pS+qA
+\]
+and uses the same squared-gap spectrum and PMNS readout rule with
+\(\sin\theta_\tau=p/(q\sqrt2)\).  This is a compatibility proxy, not a
+statistical likelihood analysis.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{0.96\linewidth}{p{0.10\linewidth}p{0.15\linewidth}p{0.15\linewidth}p{0.13\linewidth}p{0.13\linewidth}Y}
+\toprule
+Branch & Generator & \(\Delta m^2_{21}/\Delta m^2_{31}\) &
+\(\sin^2\theta_{13}\) & \(\sin^2\theta_{12}\) & Verdict \\
+\midrule
+\(3:8\) & \(-3S+8A\) & 0.030709 & 0.022663 & 0.303890 & survives \\
+\(3:7\) & \(-3S+7A\) & 0.016601 & 0.029534 & 0.298961 & fails ratio and reactor angle \\
+\(3:9\) & \(-3S+9A\) & 0.044658 & 0.017952 & 0.307229 & fails ratio and reactor angle \\
+\(2:3\) & \(-2S+3A\) & 0.005155 & 0.071157 & 0.267546 & fails all three screens \\
+\(4:15\) & \(-4S+15A\) & 0.072393 & 0.011567 & 0.311704 & nonminimal and fails ratio/reactor \\
+\(6:16\) & \(-6S+16A\) & 0.030709 & 0.022663 & 0.303890 & same-ratio equivalent, nonprimitive \\
+\bottomrule
+\end{tabularx}
+\caption{Neighbor-grammar ablation under the same v1.1 readout convention.
+The successful primitive branch is \(3:8\).  The \(6:16\) row is not an
+independent model; it is the same ratio with nonprimitive normalization.}
+\label{tab:neighbor-ablation}
+\end{table}
+
+The table supports a modest but useful statement.  The \(3:8\) grammar is not
+just one member of a large flat neighborhood of equally successful integer
+ratios.  The immediate \(3:7\) and \(3:9\) neighbors move the mass-splitting
+ratio and reactor angle in opposite wrong directions; the two-carrier neighbor
+lacks the protected three-cycle used by the selection lemma and fails the
+screens numerically; the four-carrier traceless analog is nonminimal and also
+misses the same screens.  This does not prove TC-FLAVOR from the bare Tau base,
+but it makes the frozen grammar more robust against the charge that the
+successful ratio was chosen from an unconstrained continuum.
+
+\subsection{Structural Diagnosis of Neighbor Failures}
+
+The failure pattern is informative.  The neighboring grammars do not fail as
+unrelated numerical accidents; they fail because the same channel ratio controls
+two coupled outputs at once: the squared-gap mass hierarchy and the
+orientation-leakage contribution to the PMNS readout.  Moving from \(3:8\) to
+\(3:7\) makes the mass-splitting ratio too small while pushing the reactor
+angle too high.  Moving to \(3:9\) does the opposite: the mass-splitting ratio
+is too large while the reactor angle is too low.  Thus the primitive \(3:8\)
+row sits at the point where the spectral and readout constraints are jointly
+balanced.
+
+The more distant rows fail for structural rather than merely numerical
+reasons.  The \(2:3\) row has too little carrier structure: a two-point carrier
+can distinguish two labels, but it does not support the protected cyclic
+orientation used by the minimal closure-seed lemma.  The \(4:15\) row has a
+traceless-operator form analogous to \(d^2-1\), but it is nonminimal and shifts
+the spectral/readout balance away from the neutrino fingerprint.  The
+\(6:16\) row confirms that the relevant datum is the primitive ratio: it is
+screen-compatible only because it is the same \(3:8\) ratio written with a
+nonprimitive normalization.  This is diagnostic evidence, not a bare-base
+proof, that the \(3:8\) lock is a structural closure/readout balance rather
+than an isolated fit.
+
 \section{PMNS as Readout Misalignment}
 
 The PMNS matrix is interpreted as
@@ -670,6 +792,44 @@ by the same charged-lepton leakage.  The atmospheric and CP values are not
 single numbers because the \(R_{23}(-n_{\mu\tau}/48)\) branch leaves a finite
 octant ladder.  This is why \(\theta_{13}\) and \(\theta_{12}\) are locked more
 tightly than \(\theta_{23}\) in this candidate.
+
+\subsection{Effective Parameter Count}
+
+The PMNS block is intended as a prediction compression, not as a generic
+four-parameter mixing fit.  A low-energy phenomenological PMNS description
+usually treats three mixing angles, one Dirac CP phase, two mass splittings,
+ordering, and possible Majorana phases as independent phenomenological
+quantities.  TC-FLAVOR v1.1 instead freezes the following structure before
+comparison:
+\[
+3:8,\qquad
+\frac{1}{48},\qquad
+n_{\mu\tau}\in\mathbb Z\;\text{finite branch},\qquad
+\pm\;\text{orientation sign}.
+\]
+The reactor and solar angles are locked once the \(3:8\) orientation leakage
+and \(1/48\) charged-lepton correction are specified.  The atmospheric angle
+and CP phase are not freely fit continuously; they are read from the finite
+\(n_{\mu\tau}/48\) branch ladder and the two orientation signs.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{0.92\linewidth}{p{0.32\linewidth}p{0.26\linewidth}Y}
+\toprule
+Description & Adjustable structure & Paper 15 status \\
+\midrule
+Generic PMNS phenomenology & continuous \(\theta_{12},\theta_{13},\theta_{23},\delta_{CP}\) plus mass splittings/order & descriptive fit framework \\
+TC-FLAVOR locked sector & fixed \(3:8\), fixed \(1/48\), squared-gap ratio & frozen before comparison \\
+TC-FLAVOR remaining branch & integer \(n_{\mu\tau}/48\) and orientation sign \(\pm\) & finite branch scan, not continuous fit \\
+Absolute mass scale & one external atmospheric calibration & calibrated output, not Tau-derived scale \\
+\bottomrule
+\end{tabularx}
+\caption{Effective information count.  The paper's predictive content is the
+finite compression of the neutrino/PMNS fingerprint, not a free continuous
+fit to the four PMNS observables.}
+\label{tab:parameter-count}
+\end{table}
 
 \subsection{Joint Neutrino Fingerprint}
 
@@ -925,6 +1085,21 @@ assumptions, stable CP-conserving \(\delta_{CP}\), stable deviations of
 absorb the propagation candidate into standard plus NSI plus systematic
 nuisances.
 
+\subsection{Hard Failures}
+
+The following outcomes would count as direct failures of the minimal v1.1
+neutrino/PMNS block rather than merely as pressure for auxiliary sectors:
+\begin{itemize}
+\item stable experimental preference for inverted ordering;
+\item \(\sin^2\theta_{13}\) outside the frozen reactor window after future
+global fits and systematic updates;
+\item \(\sin^2\theta_{12}\) outside the frozen solar window;
+\item no allowed \(n_{\mu\tau}/48\) branch for the stabilized
+\((\theta_{23},\delta_{CP})\) region;
+\item a Tau-side source-selection theorem that forces a minimal flavor carrier
+different from the oriented three-cycle.
+\end{itemize}
+
 \subsection{Yellow-Zone Outcomes}
 
 The following outcomes would not immediately falsify the candidate, but would
@@ -1059,6 +1234,42 @@ Propagation \(\epsilon_2\) & 0.04 & toy candidate \\
 \noindent\footnotesize Machine-readable counterpart:
 \texttt{data/derived/tc\_flavor\_v1\_1/prediction\_table.csv}.
 \normalsize
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\begin{tabularx}{0.96\linewidth}{p{0.25\linewidth}p{0.25\linewidth}Y}
+\toprule
+Freeze item & Value & SHA-256 \\
+\midrule
+TC-FLAVOR freeze & v1.1, July 2026 & version/date marker \\
+Reference script & \texttt{reference.py} &
+\begin{tabular}[t]{@{}l@{}}\tiny\texttt{6a256dd53f878949}\\
+\tiny\texttt{28832f223ee23a74}\\
+\tiny\texttt{a726d4f7bd297f22}\\
+\tiny\texttt{439f82d29c34e4e8}\end{tabular} \\
+Prediction table & \texttt{prediction\_table.csv} &
+\begin{tabular}[t]{@{}l@{}}\tiny\texttt{d571d49fb23bace2}\\
+\tiny\texttt{78dbcfabd088249a}\\
+\tiny\texttt{34e1716bb253538b}\\
+\tiny\texttt{60a2c14b0be6b219}\end{tabular} \\
+Neighbor ablation script & \texttt{neighbor\_ablation.py} &
+\begin{tabular}[t]{@{}l@{}}\tiny\texttt{28d403cb13ef413f}\\
+\tiny\texttt{946c3e9dba135669}\\
+\tiny\texttt{2fcf5c09db7cc0f4}\\
+\tiny\texttt{cb4c8b2d227d3029}\end{tabular} \\
+Neighbor ablation table & \texttt{neighbor\_ablation.csv} &
+\begin{tabular}[t]{@{}l@{}}\tiny\texttt{0c3cc2d342932e89}\\
+\tiny\texttt{6e4a4c61b252a4ce}\\
+\tiny\texttt{d9e4d5808fab8113}\\
+\tiny\texttt{2303b6eb565926a0}\end{tabular} \\
+\bottomrule
+\end{tabularx}
+\caption{Prediction-freeze ledger.  Hashes are included to make the frozen
+outputs auditable and to discourage after-the-fact adjustment.  The arXiv
+source archive is rebuilt from these files by the reproduction script.}
+\label{tab:prediction-freeze-ledger}
+\end{table}
 
 \section{Comparison with Current Oscillation Fits}
 
@@ -1518,6 +1729,52 @@ The expected completion marker is:
 \]
 The public tests verify required files, locked reference-script output,
 prediction-table markers, claim-boundary phrases, and arXiv source contents.
+
+\appendix
+
+\section{Reviewer Objections and Short Answers}
+
+\textbf{Objection 1: ``This is numerology.''}
+The model would be numerology if the successful numbers were only listed after
+the fact.  The paper instead freezes a small grammar, gives a reference script,
+records hashable output tables, and includes neighbor-grammar ablations.  This
+does not prove Tau Core, but it makes the construction externally auditable.
+
+\textbf{Objection 2: ``The \(3:8\) assignment is arbitrary.''}
+Inside TC-FLAVOR it is no longer treated as an arbitrary label choice.  The
+minimal oriented closure-seed lemma shows that a minimal non-null protected
+cyclic carrier has three states, and its traceless operator/orientation space
+has dimension \(3^2-1=8\).  The remaining open theorem is upstream: proving
+that the bare Tau base must select this flavor seed.
+
+\textbf{Objection 3: ``The density \(A_i/d_i\) was chosen to fit.''}
+The closure-density uniqueness lemma proves \(A/d\) under three explicit
+assumptions: linearity in closure amplitude, refinement invariance, and
+single-channel normalization.  A nonlinear invariant is possible only by adding
+extra structure, so it is a different model class rather than the same minimal
+grammar.
+
+\textbf{Objection 4: ``The PMNS matrix is fitted.''}
+The PMNS block has no continuously adjusted \(\theta_{12}\), \(\theta_{13}\),
+\(\theta_{23}\), and \(\delta_{CP}\) after the leakage rules are frozen.  The
+remaining freedom is a finite \(n_{\mu\tau}/48\) branch and an orientation
+sign.  This is why Table~\ref{tab:parameter-count} is included.
+
+\textbf{Objection 5: ``Koide is not solved.''}
+Agreed.  The charged-lepton block is an amplitude-balance reformulation and
+companion grammar.  It is not presented as a derivation of charged-lepton
+masses from the bare Tau base.
+
+\textbf{Objection 6: ``The CKM and propagation blocks distract from the
+neutrino claim.''}
+They are explicitly marked as toy targets.  The central claim of the paper is
+the neutrino \(3:8\) lock plus finite PMNS readout ansatz; quark and propagation
+entries are not used as central evidence.
+
+\textbf{Objection 7: ``Current data do not validate the model.''}
+Correct.  The NuFIT, KATRIN, cosmology, and neutrinoless-double-beta
+comparisons are compatibility and falsification screens.  Validation would
+require future data and likelihood-level tests with frozen nuisance handling.
 
 \section{Conclusion}
 

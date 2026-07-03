@@ -1,0 +1,7 @@
+branch,generator,dm21_dm31_ratio,sin2_theta13,sin2_theta12,verdict,note
+3:8,-3S+8A,0.030709,0.022663,0.303890,survives,TC-FLAVOR minimal oriented closure seed
+3:7,-3S+7A,0.016601,0.029534,0.298961,fails dm2+theta13,lower adjacent orientation count
+3:9,-3S+9A,0.044658,0.017952,0.307229,fails dm2+theta13,higher adjacent orientation count
+2:3,-2S+3A,0.005155,0.071157,0.267546,fails dm2+theta13+theta12,two-carrier neighbor; lacks protected three-cycle
+4:15,-4S+15A,0.072393,0.011567,0.311704,fails dm2+theta13,four-carrier traceless analog; nonminimal
+6:16,-6S+16A,0.030709,0.022663,0.303890,screen-compatible but nonminimal,same 3:8 ratio under nonprimitive normalization

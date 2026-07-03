@@ -32,6 +32,7 @@ def build_pdf() -> None:
 
 def main() -> None:
     run([sys.executable, "scripts/tc_flavor_v1_1_reference.py"])
+    run([sys.executable, "scripts/tc_flavor_neighbor_ablation.py"])
     build_pdf()
     run([sys.executable, "scripts/build_arxiv_source.py"])
     run([sys.executable, "-m", "pytest", "tests"])

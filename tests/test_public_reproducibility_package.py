@@ -20,7 +20,9 @@ def test_required_files_exist():
         "scripts/reproduce.py",
         "scripts/build_arxiv_source.py",
         "scripts/tc_flavor_v1_1_reference.py",
+        "scripts/tc_flavor_neighbor_ablation.py",
         "data/derived/tc_flavor_v1_1/prediction_table.csv",
+        "data/derived/tc_flavor_v1_1/neighbor_ablation.csv",
         "docs/input_package/TC-FLAVOR-v1.1-technical-note.md",
     ]
     for rel in required:
@@ -46,6 +48,18 @@ def test_prediction_table_contains_frozen_markers():
     assert by_quantity["minimal_mass_spectrum_meV"]["prediction"] == "m1=0;m2=8.8;m3=50"
     assert by_quantity["minimal_mass_spectrum_meV"]["status"] == "calibrated_minimal"
     assert by_quantity["propagation_epsilon_minus1"]["status"] == "toy_candidate"
+
+
+def test_neighbor_ablation_contains_stress_test_rows():
+    path = ROOT / "data/derived/tc_flavor_v1_1/neighbor_ablation.csv"
+    if not path.exists():
+        subprocess.check_call([sys.executable, "scripts/tc_flavor_neighbor_ablation.py"], cwd=ROOT)
+    rows = list(csv.DictReader(path.open()))
+    by_branch = {row["branch"]: row for row in rows}
+    assert by_branch["3:8"]["verdict"] == "survives"
+    assert by_branch["3:7"]["verdict"] == "fails dm2+theta13"
+    assert by_branch["3:9"]["verdict"] == "fails dm2+theta13"
+    assert by_branch["6:16"]["verdict"] == "screen-compatible but nonminimal"
 
 
 def test_claim_boundaries_are_explicit():
