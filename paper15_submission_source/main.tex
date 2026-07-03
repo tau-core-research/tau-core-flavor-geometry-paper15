@@ -205,7 +205,8 @@ orientation space, and charged-lepton leakage product.  The upstream question is
 why the bare Tau base selects this branch. \\
 Closure-density balance \(A_i/d_i\) & structural ansatz & Selected as the
 invariant whose cancellation fixes ratios; alternatives such as raw amplitude,
-norm, trace, character, or Casimir-like quantities are not excluded here. \\
+norm, trace, character, or Casimir-like quantities require extra justification.
+Density is the minimal channel-refinement-stable candidate inside TC-FLAVOR. \\
 \(G_\nu=bS+cA\) & sector ansatz & Minimal two-channel neutrino generator. \\
 \(b/c=-3/8\) & derived inside ansatz & Follows from the TC-FLAVOR \(3:8\)
 closure-density balance. \\
@@ -213,7 +214,8 @@ closure-density balance. \\
 spectrum convention. \\
 PMNS formula & readout-map candidate & Reproducible matrix construction, not
 yet a theorem from the bare Tau base; leakage planes, order, and denominator
-selection remain open. \\
+selection remain open, but the frozen family is finite rather than a free
+three-angle fit. \\
 Koide balance & imported empirical/geometric lock & Given a Tau-readable
 amplitude interpretation, not derived here; this is a reformulation, not a
 solution of the Koide problem. \\
@@ -1158,6 +1160,90 @@ likelihood analysis.}
 \label{fig:nufit-range-plot}
 \end{figure}
 
+\section{Partial Repairs of the Three Main Weak Points}
+
+This section records what can already be strengthened without pretending that a
+full Tau-side flavor theorem has been proved.
+
+\subsection{Branch Selection Is the Remaining Gap, Not the \(3:8\) Count}
+
+Within TC-FLAVOR, the \(3:8\) count is not an arbitrary external assignment.  It
+follows from the minimal cyclic three-flavor readout branch:
+\[
+d_{\mathrm{flavor}}=3,\qquad
+\dim\mathrm{End}(\mathbb C^3)=9,\qquad
+\dim\mathrm{End}_0(\mathbb C^3)=9-1=8.
+\]
+The scalar trace direction is removed because it cannot encode an orientation
+distinction between the three flavor labels.  The remaining traceless operator
+space is the smallest orientation-carrying closure space available once the
+readout branch has three modes.  Thus, under the branch assumption
+\[
+\mathcal F_\tau^{(3)}=\text{minimal cyclic three-mode flavor readout},
+\]
+the \(3:8\) lock is a role-counting consequence:
+\[
+\mathcal F_\tau^{(3)}
+\Longrightarrow
+(d_S,d_A)=(3,3^2-1)=(3,8).
+\]
+The unsolved problem is narrower: prove that the bare Tau base selects
+\(\mathcal F_\tau^{(3)}\) for the physical flavor readout, rather than a
+neighboring carrier or a higher-rank branch.
+
+\subsection{Why Closure Density Is the Minimal Protected Candidate}
+
+The paper still does not prove from the bare Tau base that
+\(A_i/d_i\) is the protected invariant.  It can, however, state the minimal
+criterion it satisfies.  If a closure role is replicated into \(k\) equivalent
+subchannels,
+\[
+(A_i,d_i)\mapsto(kA_i,kd_i),
+\]
+then the density is invariant:
+\[
+\frac{kA_i}{kd_i}=\frac{A_i}{d_i}.
+\]
+Raw amplitude \(A_i\) fails this replication test, and quadratic norms
+generically scale with \(k\) unless an additional normalization rule is imposed.
+Therefore \(A_i/d_i\) is the minimal channel-refinement-invariant quantity
+available in the declared role-counting grammar.  The corrected status is:
+\[
+\text{density balance is justified by refinement stability inside TC-FLAVOR,}
+\]
+but the stronger statement
+\[
+B_\tau^{\rm base}\Rightarrow
+\text{closure density is the unique protected invariant}
+\]
+remains open.
+
+\subsection{PMNS Leakage: Finite Readout Family, Not Free Fit}
+
+The PMNS operator is also not a fully derived Tau theorem, but it is more
+constrained than a generic three-angle fit.  The allowed leakage structure in
+the frozen package is
+\[
+R_{23}\!\left(-\frac{n_{\mu\tau}}{48}\right)
+R_{12}\!\left(-\frac{1}{48}\right)
+U_0
+R_{23}\!\left(\arcsin\frac{3}{8\sqrt2},\pm\frac{\pi}{2}\right).
+\]
+The reactor/solar predictions are locked once the \(3:8\) orientation leakage
+and the \(1/48\) charged-lepton correction are fixed; only the atmospheric/CP
+sector keeps the finite integer branch \(n_{\mu\tau}\).  This prevents the
+construction from absorbing arbitrary PMNS data point-by-point.  What is still
+missing is a selection theorem proving:
+\[
+\text{allowed leakage planes and order}
+\quad+\quad
+\text{denominator }48
+\quad+\quad
+\text{finite branch rule}.
+\]
+Until that theorem is supplied, the correct label is ``finite readout-map
+candidate'', not ``derivation of PMNS from first principles''.
+
 \section{Open Proof Obligations}
 
 The final-paper version should keep the following obligations visible.
@@ -1331,12 +1417,15 @@ prediction-table markers, claim-boundary phrases, and arXiv source contents.
 \section{Conclusion}
 
 TC-FLAVOR v1.1 is a compact flavor-sector Tau Core candidate.  It is strongest
-as an internally reproducible algebraic structure: a neutrino \(3:8\) lock,
-PMNS readout-misalignment pattern, charged-lepton amplitude balance, and
-explicit falsification gates.  It remains speculative.  The next finite action
-is not to promote the model as established physics, but to test the propagation
-candidate against real or quasi-real long-baseline likelihood machinery and to
-decide whether the CKM/quark sector can be upgraded beyond toy status.
+as an internally reproducible algebraic structure: a neutrino \(3:8\) lock
+derived inside the TC-FLAVOR role-counting layer, a finite PMNS
+readout-misalignment family, charged-lepton amplitude balance, and explicit
+falsification gates.  It remains speculative.  The next finite actions are not
+to promote the model as established physics, but to derive the missing bare
+Tau-base branch-selection theorem, strengthen closure-density from
+refinement-stable candidate to Tau-side protected invariant, derive the PMNS
+leakage selection rule, and only then test the toy propagation candidate against
+real or quasi-real long-baseline likelihood machinery.
 
 \bibliographystyle{unsrt}
 \bibliography{refs}
