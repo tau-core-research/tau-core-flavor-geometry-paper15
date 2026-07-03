@@ -571,7 +571,10 @@ G_\nu^{(p:q)}=-pS+qA
 \]
 and uses the same squared-gap spectrum and PMNS readout rule with
 \(\sin\theta_\tau=p/(q\sqrt2)\).  This is a compatibility proxy, not a
-statistical likelihood analysis.
+statistical likelihood analysis.  All rows are produced by the same
+\texttt{tc\_flavor\_neighbor\_ablation.py} script; the script hash and
+resulting \texttt{neighbor\_ablation.csv} hash are frozen in
+Table~\ref{tab:prediction-freeze-ledger}.
 
 \begin{table}[htbp]
 \centering
@@ -1002,77 +1005,21 @@ oriented channel is not a physical distinction but an orbit representative
 change.  This is why the paper uses the deliberately cautious term
 orbit-Majorana.
 
-\subsection{Quark Toy Grammar}
+\subsection{Auxiliary Toy Targets}
 
-The CKM sector remains toy-level, with
+The CKM and propagation blocks are not central claims of this paper.  They are
+retained as auxiliary toy targets for future work, but they are not used as
+evidence for the neutrino \(3:8\) lock or the finite PMNS readout ansatz:
 \[
-\lambda_q^{(0)}=\frac{2}{9},\qquad A_q=\frac{5}{6},\qquad B_q=\frac{1}{3},
-\qquad \delta_q=\frac{3\pi}{8}.
+\text{CKM toy grammar: hierarchical texture target, not a quark derivation,}
 \]
-No full quark-mass or CKM derivation is claimed.
-
-The CKM toy block gives
 \[
-s_{12}\simeq0.2222,\qquad
-s_{23}\simeq0.04115,\qquad
-s_{13}\simeq0.00366,\qquad
-J_q\simeq3.0\times10^{-5}.
+\text{propagation residual: future likelihood target, not empirical evidence.}
 \]
-These values are included because they make the flavor candidate testable as a
-hierarchical texture grammar, not because the quark sector is solved.  The
-quark-mass problem, running/matching, and non-toy CKM closure remain open.
-
-The Jarlskog invariant \cite{Jarlskog1985} is useful here only as a standard
-way to summarize CP-violating quark-mixing area.  The fact that the toy block
-lands near the observed hierarchy is interesting, but it is not yet a Tau Core
-derivation of CKM physics.
-
-\section{Two-Component Propagation Candidate}
-
-The frozen propagation candidate is
-\[
-K^\tau=K^\tau_{\mathrm{orient}}+K^\tau_{\mathrm{curv}},
-\]
-with
-\[
-K^\tau_{\mathrm{orient}}
-=s_{\nu/\bar{\nu}}\epsilon_{-1}
-\left(\frac{L}{L_0}\right)
-\left(\frac{E}{E_0}\right)^{-1}T_\tau,
-\]
-and
-\[
-K^\tau_{\mathrm{curv}}
-=\epsilon_2
-\left(\frac{L}{L_0}\right)
-\left(\frac{E}{E_0}\right)^2T_\tau,
-\qquad
-T_\tau=U\diag(-1,0,+1)U^\dagger.
-\]
-The frozen toy values are
-\[
-\epsilon_{-1}=0.02,\qquad \epsilon_2=0.04.
-\]
-This is toy-level.  A real test would require public or simulated
-long-baseline likelihoods and explicit standard/NSI/systematic absorption
-controls.
-
-The two energy powers have a limited interpretation.  The \(E^{-1}\) term has
-the same scaling as phase accumulation in standard oscillation kinematics,
-while the \(E^2\) term is a high-energy curvature-like deformation candidate.
-This does not mean that TC-FLAVOR has derived a new matter potential or a new
-dispersion law.  It only means that the frozen residual grammar separates a
-phase-like component from a curvature-like component and assigns them opposite
-test roles.  Standard matter effects such as the Wolfenstein mechanism
-\cite{Wolfenstein1978} are therefore controls, not automatically evidence for
-the Tau candidate.
-
-The supplied package reports reduced toy stress tests against standard refits,
-NSI-like toy refits, energy-smearing, energy-scale nuisance, and flux/background
-shape nuisance.  This manuscript records that status only as a route target.
-It does not count those toy stress tests as empirical evidence.  A future
-upgrade would have to use DUNE/T2K/NOvA-like likelihood machinery or a public
-surrogate with frozen nuisance treatment.
+Detailed formulas and status notes are moved to
+Appendix~\ref{app:auxiliary-toys}.  This keeps the main text focused on the
+neutrino/PMNS construction while preserving the auxiliary material for
+reproducibility and later tests.
 
 \section{Falsification Gates}
 
@@ -1099,6 +1046,17 @@ global fits and systematic updates;
 \item a Tau-side source-selection theorem that forces a minimal flavor carrier
 different from the oriented three-cycle.
 \end{itemize}
+
+Here ``frozen window'' does not mean an adjustable model tolerance.  The
+model-internal predictions are zero-width values,
+\[
+\sin^2\theta_{13}=0.022663,\qquad
+\sin^2\theta_{12}=0.303890.
+\]
+The practical comparison window is supplied externally by future global-fit
+uncertainties, systematics, and stated confidence intervals.  If those external
+intervals stabilize away from the frozen values, the model is not allowed to
+move the locked values without becoming a different version.
 
 \subsection{Yellow-Zone Outcomes}
 
@@ -1308,6 +1266,29 @@ structure, and a true paper-level validation would require a likelihood-level
 comparison rather than a table lookup.  Figure~\ref{fig:nufit-range-plot}
 visualizes the same comparison as a range plot.
 
+For a slightly more disciplined screen, Table~\ref{tab:pull-proxy} reports a
+rough pull proxy for the three mixing angles.  The denominator is estimated as
+one sixth of the quoted NuFIT \(3\sigma\) interval width.  This is not a
+Gaussian likelihood, does not include correlations, and is not used as a
+validation claim.
+
+\begin{table}[htbp]
+\centering
+\scriptsize
+\begin{tabularx}{0.96\linewidth}{p{0.22\linewidth}p{0.14\linewidth}p{0.14\linewidth}p{0.14\linewidth}Y}
+\toprule
+Observable & TC & NuFIT bfp & pull proxy & Note \\
+\midrule
+\(\sin^2\theta_{13}\) & 0.022663 & 0.02215 & \(+0.86\) & inside quoted range \\
+\(\sin^2\theta_{12}\) & 0.303890 & 0.308 & \(-0.35\) & inside quoted range \\
+\(\sin^2\theta_{23}\) & 0.481608 & 0.470 & \(+0.46\) & nearest listed branch \\
+\bottomrule
+\end{tabularx}
+\caption{Approximate pull proxy for the current-fit screen.  The table is a
+diagnostic summary only; it is not a global-fit likelihood.}
+\label{tab:pull-proxy}
+\end{table}
+
 The absolute-mass entries are compared only as external screens.  Oscillation
 data imply a normal-ordering lower edge near
 \(\Sigma m_\nu\simeq0.059\,\mathrm{eV}\), which is exactly where the minimal
@@ -1379,6 +1360,15 @@ conclusions follow from the stated selection assumptions.  They do not prove
 that the bare Tau base must satisfy those assumptions.
 
 \subsection{Minimal Oriented Closure-Seed Lemma}
+
+The lemma is motivated by the role that flavor plays in the candidate.  A
+flavor readout must distinguish multiple sector labels, but the PMNS block also
+uses oriented phase information; a purely unordered or two-point distinction is
+therefore too weak to carry the required orientation response.  The closed
+cyclic relation is the minimal relation type that can encode both finite
+flavor distinguishability and an orientation class without importing an
+external marker.  This motivates the assumptions below; it does not by itself
+prove that the bare Tau base must choose this relation type.
 
 \textbf{Lemma.}
 Assume that a flavor-relevant Tau seed must supply a finite carrier \(X\) with
@@ -1731,6 +1721,85 @@ The public tests verify required files, locked reference-script output,
 prediction-table markers, claim-boundary phrases, and arXiv source contents.
 
 \appendix
+
+\section{Auxiliary Toy Targets: CKM and Propagation}
+\label{app:auxiliary-toys}
+
+This appendix records the auxiliary toy blocks that are not central evidence
+for the neutrino \(3:8\) lock.  They are retained for reproducibility and for
+future cross-sector tests.
+
+\subsection{Quark Toy Grammar}
+
+The CKM sector remains toy-level, with
+\[
+\lambda_q^{(0)}=\frac{2}{9},\qquad A_q=\frac{5}{6},\qquad B_q=\frac{1}{3},
+\qquad \delta_q=\frac{3\pi}{8}.
+\]
+No full quark-mass or CKM derivation is claimed.
+
+The CKM toy block gives
+\[
+s_{12}\simeq0.2222,\qquad
+s_{23}\simeq0.04115,\qquad
+s_{13}\simeq0.00366,\qquad
+J_q\simeq3.0\times10^{-5}.
+\]
+These values are included because they make the flavor candidate testable as a
+hierarchical texture grammar, not because the quark sector is solved.  The
+quark-mass problem, running/matching, and non-toy CKM closure remain open.
+
+The Jarlskog invariant \cite{Jarlskog1985} is useful here only as a standard
+way to summarize CP-violating quark-mixing area.  The fact that the toy block
+lands near the observed hierarchy is interesting, but it is not yet a Tau Core
+derivation of CKM physics.
+
+\subsection{Two-Component Propagation Candidate}
+
+The frozen propagation candidate is
+\[
+K^\tau=K^\tau_{\mathrm{orient}}+K^\tau_{\mathrm{curv}},
+\]
+with
+\[
+K^\tau_{\mathrm{orient}}
+=s_{\nu/\bar{\nu}}\epsilon_{-1}
+\left(\frac{L}{L_0}\right)
+\left(\frac{E}{E_0}\right)^{-1}T_\tau,
+\]
+and
+\[
+K^\tau_{\mathrm{curv}}
+=\epsilon_2
+\left(\frac{L}{L_0}\right)
+\left(\frac{E}{E_0}\right)^2T_\tau,
+\qquad
+T_\tau=U\diag(-1,0,+1)U^\dagger.
+\]
+The frozen toy values are
+\[
+\epsilon_{-1}=0.02,\qquad \epsilon_2=0.04.
+\]
+This is toy-level.  A real test would require public or simulated
+long-baseline likelihoods and explicit standard/NSI/systematic absorption
+controls.
+
+The two energy powers have a limited interpretation.  The \(E^{-1}\) term has
+the same scaling as phase accumulation in standard oscillation kinematics,
+while the \(E^2\) term is a high-energy curvature-like deformation candidate.
+This does not mean that TC-FLAVOR has derived a new matter potential or a new
+dispersion law.  It only means that the frozen residual grammar separates a
+phase-like component from a curvature-like component and assigns them opposite
+test roles.  Standard matter effects such as the Wolfenstein mechanism
+\cite{Wolfenstein1978} are therefore controls, not automatically evidence for
+the Tau candidate.
+
+The supplied package reports reduced toy stress tests against standard refits,
+NSI-like toy refits, energy-smearing, energy-scale nuisance, and flux/background
+shape nuisance.  This manuscript records that status only as a route target.
+It does not count those toy stress tests as empirical evidence.  A future
+upgrade would have to use DUNE/T2K/NOvA-like likelihood machinery or a public
+surrogate with frozen nuisance treatment.
 
 \section{Reviewer Objections and Short Answers}
 
