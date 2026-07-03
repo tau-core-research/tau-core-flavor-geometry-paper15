@@ -43,6 +43,8 @@ def test_prediction_table_contains_frozen_markers():
     by_quantity = {row["quantity"]: row for row in rows}
     assert by_quantity["neutrino_generator"]["prediction"] == "-3S+8A"
     assert by_quantity["dm21_dm31_ratio"]["prediction"] == "0.030709"
+    assert by_quantity["minimal_mass_spectrum_meV"]["prediction"] == "m1=0;m2=8.8;m3=50"
+    assert by_quantity["minimal_mass_spectrum_meV"]["status"] == "calibrated_minimal"
     assert by_quantity["propagation_epsilon_minus1"]["status"] == "toy_candidate"
 
 

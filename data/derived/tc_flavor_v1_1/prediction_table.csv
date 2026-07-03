@@ -2,6 +2,7 @@ quantity,prediction,status
 neutrino_generator,-3S+8A,locked
 dm21_dm31_ratio,0.030709,locked
 ordering,normal,locked_minimal
+minimal_mass_spectrum_meV,"m1=0;m2=8.8;m3=50",calibrated_minimal
 sin2_theta13,0.022663,locked
 sin2_theta12,0.303890,locked
 sin2_theta23_preferred_lower,0.481608,branch
@@ -9,8 +10,8 @@ sin2_theta23_minimal,0.500396,branch
 sin2_theta23_preferred_upper,0.519184,branch
 delta_cp_pi_Aplus_minimal,0.530941,branch
 delta_cp_pi_Aminus_minimal,1.469059,branch
-sum_mnu_eV,0.059,minimal
-m_beta_eV,0.009,minimal
+sum_mnu_eV,0.059,calibrated_minimal
+m_beta_eV,0.009,calibrated_minimal
 m_betabeta_meV,1.5-3.7,conditional_orbit_majorana
 charged_lepton_Q,2/3,locked
 charged_lepton_phi,-2/9,locked

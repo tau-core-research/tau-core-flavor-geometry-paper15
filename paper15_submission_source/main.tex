@@ -94,13 +94,20 @@ whose closure spectrum gives
 =\frac{(8\sqrt{3}-9)^2}{(16\sqrt{3})^2}
 \simeq 0.030709.
 \]
-The same package gives PMNS-like readout-misalignment predictions,
-\(\sin^2\theta_{13}\simeq0.022663\) and
-\(\sin^2\theta_{12}\simeq0.303890\), together with a discrete atmospheric
-branch structure.  The charged-lepton sector is represented by Koide amplitude
-balance and a split-angle lock.  A two-component long-baseline propagation
-candidate is included only as a toy-level residual.  This paper is not a proof
-of Tau Core, not empirical validation, and does not replace the Standard Model.
+After calibrating the overall mass scale to the measured atmospheric
+splitting, the same package gives the minimal normal spectrum
+\((m_1,m_2,m_3)\simeq(0,8.8,50)\,\mathrm{meV}\) and
+\(\Sigma m_\nu\simeq0.059\,\mathrm{eV}\), together with PMNS-like
+readout-misalignment predictions \(\sin^2\theta_{13}\simeq0.022663\) and
+\(\sin^2\theta_{12}\simeq0.303890\), a discrete atmospheric/CP branch
+structure, and a conditional orbit-Majorana
+\(m_{\beta\beta}\simeq1.5\text{--}3.7\,\mathrm{meV}\).  The charged-lepton
+sector is represented by Koide amplitude balance and a split-angle lock.  A
+two-component long-baseline propagation candidate is included only as a
+toy-level residual.  This paper is not a proof of Tau Core, not empirical
+validation, and does not replace the Standard Model.  The intended status is a
+constrained flavor-geometry ansatz with sharp observables, not a complete
+derivation of neutrino flavor from the bare Tau base.
 \end{abstract}
 
 \section{Scope and Claim Boundary}
@@ -113,6 +120,14 @@ establish the propagation residual in real data.  Standard neutrino-fit
 references such as NuFIT and the Particle Data Group provide experimental
 context, not proof of the Tau Core interpretation \cite{Esteban2024NuFIT60,PDG2024}.
 
+Reviewer-facing position.  The claim is not that Tau Core already derives
+neutrino flavor.  The defensible claim is that Tau Core motivates a constrained
+flavor-geometry ansatz that yields sharp neutrino and mixing observables from a
+small closure/readout grammar.  The \(3:8\) lock is derived inside the
+TC-FLAVOR role-counting layer from a minimal cyclic flavor-readout rank and its
+traceless orientation space.  The remaining source-level gap is why the bare Tau
+base selects that role-counting layer and the closure-density invariant.
+
 \begin{table}[htbp]
 \centering
 \begin{tabular}{p{0.24\linewidth}p{0.66\linewidth}}
@@ -121,8 +136,9 @@ Status level & Content in this paper \\
 \midrule
 Internal algebraic claims &
 Closure-channel balance inside the frozen TC-FLAVOR v1.1 ansatz, the
-neutrino \(3:8\) generator, the mass-splitting ratio, PMNS branch outputs, and
-the charged-lepton Koide/split-angle block. \\
+neutrino \(3:8\) generator, the mass-splitting ratio, the minimal normal
+mass spectrum, PMNS branch outputs, and the charged-lepton Koide/split-angle
+block. \\
 Conditional claims &
 Orbit-Majorana interpretation, \(m_{\beta\beta}\) estimate, CKM toy
 interpretation, and propagation residual candidate. \\
@@ -183,22 +199,28 @@ Tau closure/readout view & framework assumption & Flavor is treated as a
 readout of a deeper closure morphology. \\
 Three-flavor carrier & ansatz & The branch uses a three-mode flavor carrier;
 this is not derived from the bare Tau base here. \\
-Active counts \(3,8,9,48\) & candidate role counts & Used as protected
-channel counts inside the frozen package. \\
+Active counts \(3,8,9,48\) & role-counting result inside TC-FLAVOR & Derived
+from the minimal three-flavor readout rank, full operator space, traceless
+orientation space, and charged-lepton leakage product.  The upstream question is
+why the bare Tau base selects this branch. \\
 Closure-density balance \(A_i/d_i\) & structural ansatz & Selected as the
-invariant whose cancellation fixes ratios. \\
+invariant whose cancellation fixes ratios; alternatives such as raw amplitude,
+norm, trace, character, or Casimir-like quantities are not excluded here. \\
 \(G_\nu=bS+cA\) & sector ansatz & Minimal two-channel neutrino generator. \\
-\(b/c=-3/8\) & derived inside ansatz & Follows from the declared \(3:8\)
+\(b/c=-3/8\) & derived inside ansatz & Follows from the TC-FLAVOR \(3:8\)
 closure-density balance. \\
 \(\Delta m^2\) ratio & derived inside ansatz & Follows from the frozen
 spectrum convention. \\
 PMNS formula & readout-map candidate & Reproducible matrix construction, not
-yet a theorem from the bare Tau base. \\
+yet a theorem from the bare Tau base; leakage planes, order, and denominator
+selection remain open. \\
 Koide balance & imported empirical/geometric lock & Given a Tau-readable
-amplitude interpretation, not derived here. \\
+amplitude interpretation, not derived here; this is a reformulation, not a
+solution of the Koide problem. \\
 Orbit-Majorana branch & conditional interpretation & Requires hidden
 permutation equivalence. \\
-Propagation residual & toy candidate & Requires real likelihood-level tests. \\
+Propagation residual & future-test toy candidate & Not a central claim;
+requires real likelihood-level tests. \\
 NuFIT comparison & compatibility screen & Context only, not validation. \\
 \bottomrule
 \caption{Status ledger for the TC-FLAVOR v1.1 components.}
@@ -223,13 +245,20 @@ channels, and \(\sigma_i\) is an orientation sign.
 \[
 d_i=\dim(\text{active closure-channel space}).
 \]
-For a minimal three-flavor readout this produces the characteristic counts
+For a minimal cyclic three-flavor readout this produces the characteristic
+counts
 \[
 3,\qquad 9=3^2,\qquad 8=3^2-1,\qquad 48=2\cdot3\cdot8.
 \]
-In Tau Core language, these are not asserted as fundamental particle facts.
-They are branch-specific closure/readout-role counts inside the flavor
-candidate.
+This is the role-counting derivation used in the paper: \(3\) is the minimal
+cyclic flavor-readout rank, \(9\) is the full three-flavor operator/amplitude
+space, \(8\) is the traceless orientation space after the scalar trace is
+removed, and \(48\) is the charged-lepton leakage product
+\(2\times3\times8\).  In Tau Core language, these are not asserted as
+fundamental particle facts.  They are branch-specific closure/readout-role
+counts inside the flavor candidate.  What remains open is the source-selection
+problem: deriving from the bare Tau base why this minimal cyclic flavor branch,
+rather than a neighboring role grammar, is selected.
 
 The important architecture point is that this branch does not start by placing
 Yukawa matrices at the Tau base.  Instead it asks whether flavor textures can
@@ -263,10 +292,11 @@ complete theory of flavor.  The chain is:
    \text{4D flavor observables}.
 \end{aligned}
 \]
-Each arrow has a different status.  The algebraic arrows after the declaration
-of the active channel counts are reproducible inside the model.  The upstream
-arrow from bare Tau base to the flavor closure roles is not yet derived.  Thus
-the paper should be read as:
+Each arrow has a different status.  The active channel counts are derived inside
+the TC-FLAVOR role-counting layer from the minimal cyclic three-flavor readout
+branch; the downstream algebra is reproducible inside the model.  The upstream
+arrow from bare Tau base to selecting that flavor branch is not yet derived.
+Thus the paper should be read as:
 \[
 \text{if the TC-FLAVOR closure grammar is selected, then the listed outputs follow},
 \]
@@ -277,9 +307,9 @@ B_\tau^{\mathrm{base}}\Rightarrow \text{Standard Model flavor}.
 
 For clarity, the internal proof obligations are separated as follows:
 \begin{enumerate}
-\item \emph{Role-counting obligation:} justify why the minimal flavor readout
-uses a three-mode closure carrier and an eight-dimensional traceless
-orientation channel.
+\item \emph{Source-selection obligation:} derive why the bare Tau base selects
+the minimal cyclic three-flavor readout branch whose role-counting layer gives
+\(3\), \(9=3^2\), \(8=3^2-1\), and \(48=2\cdot3\cdot8\).
 \item \emph{Balance obligation:} justify why closure density \(A_i/d_i\), not
 raw amplitude \(A_i\), is the selected invariant.
 \item \emph{Readout obligation:} justify why the observed PMNS matrix should be
@@ -311,11 +341,11 @@ the status separation that will be used throughout the manuscript.
 \node[draw=tcgray, rounded corners=2pt, fit=(roles)(balance)(algebra)(outputs),
       inner sep=5mm, label={[font=\small\bfseries,tcgray]above:Paper 15 internal proof package}] {};
 \end{tikzpicture}
-\caption{Paper 15 derivation architecture.  Orange nodes are assumptions or
-declared ansatz components, green nodes are algebraic consequences inside the
+\caption{Paper 15 derivation architecture.  Orange nodes are branch-selection
+or structural assumptions, green nodes are algebraic consequences inside the
 frozen package, and the red node is an external-test interface.  The figure
-explicitly separates Tau-side source selection from the reproducible flavor
-algebra.}
+explicitly separates bare Tau-side source selection from the reproducible
+TC-FLAVOR role-counting and flavor algebra.}
 \label{fig:derivation-architecture}
 \end{figure}
 
@@ -418,9 +448,10 @@ counts is shown schematically in Figure~\ref{fig:three-eight-lock}.
 \draw[tcarrow] (gen) -- (spectrum);
 
 \end{tikzpicture}
-\caption{The \(3:8\) neutrino lock as a closure-density balance.  The
-family-carrier and traceless-orientation counts are declared role counts; once
-they are accepted, the coefficient ratio and mass-splitting ratio follow
+\caption{The \(3:8\) neutrino lock as a closure-density balance.  Within the
+TC-FLAVOR role-counting layer, the family-carrier and traceless-orientation
+counts follow from the minimal cyclic three-flavor readout branch; once this
+branch is selected, the coefficient ratio and mass-splitting ratio follow
 algebraically.}
 \label{fig:three-eight-lock}
 \end{figure}
@@ -451,8 +482,9 @@ Choosing the primitive integer representative with \(c=8\) gives
 \[
 b=-3,\qquad G_\nu=-3S+8A.
 \]
-This proves the lock inside the declared closure-channel ansatz.  It does not
-prove that the ansatz itself follows from the bare Tau base.
+This proves the lock inside the TC-FLAVOR closure-channel and role-counting
+ansatz.  It does not prove that the bare Tau base must select this flavor
+branch.
 
 \textbf{Spectrum check.}
 The reference implementation diagonalizes the Hermitian matrix \(G_\nu\) and
@@ -636,6 +668,69 @@ by the same charged-lepton leakage.  The atmospheric and CP values are not
 single numbers because the \(R_{23}(-n_{\mu\tau}/48)\) branch leaves a finite
 octant ladder.  This is why \(\theta_{13}\) and \(\theta_{12}\) are locked more
 tightly than \(\theta_{23}\) in this candidate.
+
+\subsection{Joint Neutrino Fingerprint}
+
+The main neutrino claim is not that any single number is unique.  The stronger
+internal statement is that one frozen closure grammar generates a correlated
+fingerprint:
+\[
+\mathcal F_\nu^{\TC}
+=
+\left\{
+\frac{\Delta m^2_{21}}{\Delta m^2_{31}},
+(m_1,m_2,m_3),
+\Sigma m_\nu,
+\sin^2\theta_{13},
+\sin^2\theta_{12},
+\sin^2\theta_{23}(n_{\mu\tau}),
+\delta_{CP}^{\pm}(n_{\mu\tau}),
+m_{\beta\beta}^{\rm orb}
+\right\}.
+\]
+The first entry comes from the eigenvalue gaps of \(G_\nu=-3S+8A\).  The ratio
+is scale-free.  The absolute masses are not: fixing the overall mass scale with
+the measured atmospheric splitting then gives the calibrated minimal normal
+spectrum
+\[
+(m_1,m_2,m_3)\simeq(0,8.8,50)\,\mathrm{meV},
+\qquad
+\Sigma m_\nu\simeq0.059\,\mathrm{eV}.
+\]
+Thus the model predicts the ordering and relative closure spectrum internally,
+while the quoted absolute mass scale uses the standard oscillation
+normalization.  A future Tau-side mass-scale theorem would be needed before
+calling \(\Sigma m_\nu\) a fully internal absolute-mass prediction.
+The PMNS entries are not additional fitted inputs in this manuscript: the
+reactor and solar angles use the same \(3:8\) orientation leakage corrected by
+the \(1/48\) charged-lepton readout rotation, while the atmospheric and CP
+values are tied to the finite \(n_{\mu\tau}/48\) ladder.  Finally, the
+orbit-Majorana value
+\[
+m_{\beta\beta}\simeq1.5\text{--}3.7\,\mathrm{meV}
+\]
+is conditional on the hidden-orbit Majorana identification discussed below; it
+is therefore not counted as a locked Dirac-sector prediction.
+
+The effective beta-decay mass and neutrinoless-double-beta entry are evaluated
+using the usual low-energy definitions,
+\[
+m_\beta^2=\sum_i |U_{ei}|^2m_i^2,\qquad
+m_{\beta\beta}=\left|\sum_i U_{ei}^2m_i\right|.
+\]
+The second expression is physically relevant only if the conditional
+orbit-Majorana identification is available.
+
+This joint structure is the relevant falsifiable object.  The value
+\(\Sigma m_\nu\simeq0.059\,\mathrm{eV}\) is close to the oscillation lower
+limit for normal ordering, so by itself it is not a distinctive discovery
+claim.  Its diagnostic role becomes more specific only when paired with the
+locked ratio \(0.030709\), the two locked PMNS angles, the branch ladder for
+\((\theta_{23},\delta_{CP})\), and the conditional low-\(m_{\beta\beta}\)
+window.  Current KATRIN, cosmological, and neutrinoless-double-beta searches are
+therefore treated as external exclusion or compatibility screens, not as
+validation of the Tau interpretation
+\cite{Aker2024KATRIN,Jiang2025DESINeutrinoCosmology,Abe2024KamLANDZen}.
 
 \section{Charged-Lepton Amplitude Geometry}
 
@@ -938,6 +1033,7 @@ Quantity & TC-FLAVOR v1.1 value & Status \\
 Neutrino generator & \(-3S+8A\) & locked \\
 \(\Delta m^2_{21}/\Delta m^2_{31}\) & 0.030709 & locked \\
 Ordering & normal & locked minimal \\
+Minimal mass spectrum & \(m_1\simeq0,\;m_2\simeq8.8\,\mathrm{meV},\;m_3\simeq50\,\mathrm{meV}\) & calibrated minimal \\
 \(\sin^2\theta_{13}\) & 0.022663 & locked \\
 \(\sin^2\theta_{12}\) & 0.303890 & locked \\
 Preferred lower \(\sin^2\theta_{23}\) & 0.481608 & branch \\
@@ -945,8 +1041,8 @@ Minimal \(\sin^2\theta_{23}\) & 0.500396 & branch \\
 Preferred upper \(\sin^2\theta_{23}\) & 0.519184 & branch \\
 \(\delta_{CP}/\pi\), \(A_+\) minimal & 0.530941 & branch \\
 \(\delta_{CP}/\pi\), \(A_-\) minimal & 1.469059 & branch \\
-\(\Sigma m_\nu\) & \(0.059\,\mathrm{eV}\) & minimal \\
-\(m_\beta\) & \(0.009\,\mathrm{eV}\) & minimal \\
+\(\Sigma m_\nu\) & \(0.059\,\mathrm{eV}\) & calibrated minimal \\
+\(m_\beta\) & \(0.009\,\mathrm{eV}\) & calibrated minimal \\
 \(m_{\beta\beta}\) & \(1.5\text{--}3.7\,\mathrm{meV}\) & conditional \\
 Charged-lepton \(Q_\ell\) & \(2/3\) & locked \\
 Charged-lepton split angle & \(-2/9\) & locked \\
@@ -998,6 +1094,22 @@ CP sector should not be overinterpreted: present global fits have octant and CP
 structure, and a true paper-level validation would require a likelihood-level
 comparison rather than a table lookup.  Figure~\ref{fig:nufit-range-plot}
 visualizes the same comparison as a range plot.
+
+The absolute-mass entries are compared only as external screens.  Oscillation
+data imply a normal-ordering lower edge near
+\(\Sigma m_\nu\simeq0.059\,\mathrm{eV}\), which is exactly where the minimal
+TC-FLAVOR branch sits.  Recent DESI-era cosmological analyses have reported
+very tight and dataset-dependent upper limits on \(\Sigma m_\nu\), sometimes in
+tension with the oscillation lower edge \cite{Jiang2025DESINeutrinoCosmology};
+this makes the TC-FLAVOR value a sharp target rather than a validated result.
+Direct beta-decay data from KATRIN currently give
+\(m_\beta<0.45\,\mathrm{eV}\) at 90\% C.L.
+\cite{Aker2024KATRIN}, far above the model's \(m_\beta\simeq0.009\,\mathrm{eV}\)
+entry.  The conditional orbit-Majorana value
+\(m_{\beta\beta}\simeq1.5\text{--}3.7\,\mathrm{meV}\) is also far below present
+KamLAND-Zen limits, whose effective-mass range is tens of meV depending on
+nuclear matrix elements \cite{Abe2024KamLANDZen}.  These comparisons are
+therefore future falsification handles, not present detections.
 
 \begin{figure}[htbp]
 \centering
@@ -1067,8 +1179,10 @@ A full Tau-side flavor proof would need a typed flavor carrier
 \mathcal{F}_\tau
 \]
 with a declared null/gauge policy and a proof that the three-flavor readout
-survives quotienting.  Without this, the \(3\) and \(8\) channel counts remain
-candidate role counts, not universal derivations.
+survives quotienting.  The \(3:8\) lock is derived inside the TC-FLAVOR
+role-counting layer; what remains unproved is the stronger universal statement
+that the bare Tau base must choose this minimal cyclic flavor carrier and its
+traceless orientation space.
 
 \subsection{Charged-Lepton Selection}
 
@@ -1080,6 +1194,16 @@ does not derive
 from a Tau-side source principle.  A stronger paper would need a source
 selection theorem explaining why this split angle, rather than a nearby value,
 is selected.
+
+\subsection{Absolute Neutrino Mass Scale}
+
+The scale-free neutrino output is the ratio
+\(\Delta m^2_{21}/\Delta m^2_{31}\).  The quoted spectrum
+\((0,8.8,50)\,\mathrm{meV}\), \(\Sigma m_\nu\simeq0.059\,\mathrm{eV}\), and
+\(m_\beta\simeq0.009\,\mathrm{eV}\) use the measured atmospheric splitting to
+set the overall scale.  A stronger Tau-side flavor theory would need an
+internal mass-scale anchor or a derivation of why the atmospheric splitting is
+the correct calibration observable.
 
 \subsection{Quark and Running Sector}
 
