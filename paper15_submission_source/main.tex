@@ -1160,89 +1160,194 @@ likelihood analysis.}
 \label{fig:nufit-range-plot}
 \end{figure}
 
-\section{Partial Repairs of the Three Main Weak Points}
+\section{Conditional Theorem-Level Repairs}
 
-This section records what can already be strengthened without pretending that a
-full Tau-side flavor theorem has been proved.
+This section upgrades the three main weak points as far as the present
+assumptions allow.  The results below are genuine conditional derivations: the
+conclusions follow from the stated selection assumptions.  They do not prove
+that the bare Tau base must satisfy those assumptions.
 
-\subsection{Branch Selection Is the Remaining Gap, Not the \(3:8\) Count}
+\subsection{Minimal Oriented Closure-Seed Lemma}
 
-Within TC-FLAVOR, the \(3:8\) count is not an arbitrary external assignment.  It
-follows from the minimal cyclic three-flavor readout branch:
+\textbf{Lemma.}
+Assume that a flavor-relevant Tau seed must supply a finite carrier \(X\) with
+(i) a non-null distinction, (ii) a closed cyclic relation, (iii) an orientation
+class not removed by the declared null/gauge policy, and (iv) no inactive
+carrier points.  Then the minimal admissible carrier has three points.  Its
+scalar/traceless operator decomposition gives the TC-FLAVOR counts
 \[
-d_{\mathrm{flavor}}=3,\qquad
-\dim\mathrm{End}(\mathbb C^3)=9,\qquad
+d_S=3,\qquad d_{\rm full}=3^2=9,\qquad d_A=3^2-1=8.
+\]
+
+\textbf{Proof.}
+One point cannot carry a non-null distinction.  Two points can carry a
+distinction, but a closed two-step cycle has no protected cyclic orientation:
+reversal is represented by the only nontrivial exchange of the two points, so
+the orientation is quotient-removable unless an extra external marker is added.
+Condition (iii) forbids relying on such a removable orientation marker, while
+condition (iv) forbids adding inactive points.  The smallest carrier that can
+support a closed cyclic relation whose two orientations are distinguished by
+the orientation-preserving cyclic structure is therefore the three-cycle.  Thus
+the minimal flavor-relevant oriented closure carrier is
+\[
+|X|=3,\qquad X\simeq\mathcal F_\tau^{(3)}.
+\]
+On a three-mode carrier the full linear operator/amplitude space has dimension
+\[
+\dim\mathrm{End}(\mathbb C^3)=9.
+\]
+The scalar trace direction is one-dimensional and does not encode an
+orientation distinction between flavor labels.  Removing it leaves
+\[
 \dim\mathrm{End}_0(\mathbb C^3)=9-1=8.
 \]
-The scalar trace direction is removed because it cannot encode an orientation
-distinction between the three flavor labels.  The remaining traceless operator
-space is the smallest orientation-carrying closure space available once the
-readout branch has three modes.  Thus, under the branch assumption
-\[
-\mathcal F_\tau^{(3)}=\text{minimal cyclic three-mode flavor readout},
-\]
-the \(3:8\) lock is a role-counting consequence:
-\[
-\mathcal F_\tau^{(3)}
-\Longrightarrow
-(d_S,d_A)=(3,3^2-1)=(3,8).
-\]
-The unsolved problem is narrower: prove that the bare Tau base selects
-\(\mathcal F_\tau^{(3)}\) for the physical flavor readout, rather than a
-neighboring carrier or a higher-rank branch.
+Thus the minimal cyclic branch has the role counts \((3,8)\) used in the
+neutrino lock.  \(\square\)
 
-\subsection{Why Closure Density Is the Minimal Protected Candidate}
+The remaining unproved step is now sharper than before: one must derive, from
+\(B_\tau^{\rm base}\), that the flavor-relevant seed must be a minimal
+non-null oriented closed relation satisfying conditions (i)--(iv).  The
+\(3:8\) count itself is not an arbitrary assignment inside TC-FLAVOR; it follows
+from minimal oriented closure once that source-selection principle is supplied.
 
-The paper still does not prove from the bare Tau base that
-\(A_i/d_i\) is the protected invariant.  It can, however, state the minimal
-criterion it satisfies.  If a closure role is replicated into \(k\) equivalent
-subchannels,
-\[
-(A_i,d_i)\mapsto(kA_i,kd_i),
-\]
-then the density is invariant:
-\[
-\frac{kA_i}{kd_i}=\frac{A_i}{d_i}.
-\]
-Raw amplitude \(A_i\) fails this replication test, and quadratic norms
-generically scale with \(k\) unless an additional normalization rule is imposed.
-Therefore \(A_i/d_i\) is the minimal channel-refinement-invariant quantity
-available in the declared role-counting grammar.  The corrected status is:
-\[
-\text{density balance is justified by refinement stability inside TC-FLAVOR,}
-\]
-but the stronger statement
-\[
-B_\tau^{\rm base}\Rightarrow
-\text{closure density is the unique protected invariant}
-\]
-remains open.
+\subsection{Closure-Density Uniqueness Lemma}
 
-\subsection{PMNS Leakage: Finite Readout Family, Not Free Fit}
-
-The PMNS operator is also not a fully derived Tau theorem, but it is more
-constrained than a generic three-angle fit.  The allowed leakage structure in
-the frozen package is
+\textbf{Lemma.}
+Let \(I(A,d)\) be a scalar closure invariant for a role with total closure
+amplitude \(A\) distributed over \(d>0\) equivalent active channels.  Suppose
+\(I\) satisfies:
 \[
-R_{23}\!\left(-\frac{n_{\mu\tau}}{48}\right)
+\text{linearity in }A,\qquad
+I(kA,kd)=I(A,d)\;\; (k>0),\qquad
+I(A,1)=A.
+\]
+Then
+\[
+I(A,d)=\frac{A}{d}.
+\]
+
+\textbf{Proof.}
+Linearity in \(A\) gives
+\[
+I(A,d)=A\,f(d)
+\]
+for some function \(f\).  Refinement invariance gives
+\[
+A f(d)=I(A,d)=I(kA,kd)=kA f(kd),
+\]
+so, for \(A\neq0\),
+\[
+f(kd)=\frac{f(d)}{k}.
+\]
+Set \(d=1\).  The normalization \(I(A,1)=A\) gives \(f(1)=1\), hence
+\[
+f(k)=\frac{1}{k}.
+\]
+Writing \(k=d\) yields \(f(d)=1/d\), and therefore
+\[
+I(A,d)=\frac{A}{d}.
+\]
+The case \(A=0\) follows by linearity.  \(\square\)
+
+This proves uniqueness in the normalized linear/refinement-stable class.  A
+reviewer could still propose nonlinear invariants, but those would violate at
+least one of the stated minimality assumptions or require extra structure not
+used by TC-FLAVOR.
+
+\subsection{PMNS Leakage Selection Lemma}
+
+\textbf{Lemma.}
+Assume the following TC-FLAVOR leakage rules:
+\begin{enumerate}
+\item the neutrino-side orientation leakage acts in the \((2,3)\) plane of the
+tribimaximal frame;
+\item the charged-lepton correction uses the minimal adjacent leakage
+\((1,2)\) with unit step \(1/48\);
+\item atmospheric leakage is the finite integer branch \(n_{\mu\tau}/48\) in
+the \((2,3)\) plane;
+\item the neutrino orientation angle is fixed by the \(3:8\) lock as
+\(\sin\theta_\tau=3/(8\sqrt2)\), with the two CP orientations
+\(\pm\pi/2\).
+\end{enumerate}
+Then the PMNS readout map is uniquely
+\[
+U_{\mathrm{PMNS}}^{\TC}
+=R_{23}\!\left(-\frac{n_{\mu\tau}}{48}\right)
 R_{12}\!\left(-\frac{1}{48}\right)
 U_0
-R_{23}\!\left(\arcsin\frac{3}{8\sqrt2},\pm\frac{\pi}{2}\right).
+R_{23}\!\left(\arcsin\frac{3}{8\sqrt2},\pm\frac{\pi}{2}\right)
 \]
-The reactor/solar predictions are locked once the \(3:8\) orientation leakage
-and the \(1/48\) charged-lepton correction are fixed; only the atmospheric/CP
-sector keeps the finite integer branch \(n_{\mu\tau}\).  This prevents the
-construction from absorbing arbitrary PMNS data point-by-point.  What is still
-missing is a selection theorem proving:
+up to the discrete atmospheric branch and the two orientation signs.
+
+\textbf{Proof.}
+The PMNS readout is defined as \(U_{\rm PMNS}=R_\ell^\dagger R_\nu\).  Rules
+1 and 4 fix the neutrino frame to
 \[
-\text{allowed leakage planes and order}
-\quad+\quad
-\text{denominator }48
-\quad+\quad
-\text{finite branch rule}.
+R_\nu=U_0R_{23}\!\left(\arcsin\frac{3}{8\sqrt2},\pm\frac{\pi}{2}\right).
 \]
-Until that theorem is supplied, the correct label is ``finite readout-map
-candidate'', not ``derivation of PMNS from first principles''.
+Rules 2 and 3 fix the charged-lepton frame correction to
+\[
+R_\ell^\dagger=
+R_{23}\!\left(-\frac{n_{\mu\tau}}{48}\right)
+R_{12}\!\left(-\frac{1}{48}\right).
+\]
+Multiplying these two fixed factors gives exactly the displayed expression.
+There are no continuous free angles left; only the declared integer branch
+\(n_{\mu\tau}\) and the orientation sign remain.  \(\square\)
+
+This is a selection theorem for the frozen finite leakage family, not a proof
+that the leakage rules themselves follow from the bare Tau base.  The next
+Tau-side task is to derive rules 1--4 from a typed readout-interface principle.
+
+\subsection{Tau-Base Selection Route Verdict}
+
+The Tau Core theory architecture supplies a partial route toward the missing
+bare-base selection, but not a finished proof.  The relevant architecture
+ingredients are:
+\[
+\begin{aligned}
+B_\tau^{\rm base}+M_{\rm seed}
+&\rightarrow M_\tau^{\rm stab},\\
+M_\tau^{\rm stab}
+&\rightarrow
+\{A_{\rm support},T_{\rm defect},S_{\rm survival},
+O_{\rm orientation},B_{\rm balance},R_{\rm readout}\},\\
+R_{\rm flavor}(M_\tau^{\rm stab})
+&\rightarrow \text{flavor-sector readout}.
+\end{aligned}
+\]
+The Paper 15 flavor branch uses exactly these role types: support/carrier,
+protected non-null distinction, quotient survival, orientation, balance, and
+sector readout.  Therefore the current architecture can justify the following
+conditional route:
+\[
+\small
+\begin{gathered}
+\text{non-null minimal closed distinction}
++\text{ protected cyclic orientation}
++\text{ protected quotient survival}\\
++\text{ branch-specific flavor readout}\\
++\text{ interface admissibility}
+\Longrightarrow
+\mathcal F_\tau^{(3)}
+\Longrightarrow
+(3,8)\text{ role-counting lock}.
+\end{gathered}
+\]
+This is the strongest present answer to the bare-base question.  It narrows the
+missing theorem to a single source-selection statement:
+\[
+\begin{gathered}
+B_\tau^{\rm base},M_{\rm seed},\mathcal C_\tau\\
+\Longrightarrow
+\text{minimal non-null oriented closed flavor seed}\\
+\text{with protected readout}.
+\end{gathered}
+\]
+If that statement is proved, the branch-selection lemma above promotes from a
+conditional TC-FLAVOR lemma to a Tau-side selection theorem.  If it fails, the
+Paper 15 candidate remains an internally reproducible flavor texture grammar
+without a bare-base origin.
 
 \section{Open Proof Obligations}
 
