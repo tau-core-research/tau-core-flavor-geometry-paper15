@@ -927,6 +927,8 @@ m_\tau/m_\mu\simeq16.818.
 The Koide relation is a known empirical mass relation in flavor physics
 \cite{Koide1981}; the Tau Core statement here is only that the supplied
 candidate reads it as a closure-amplitude balance.
+Nothing in the central neutrino \(3:8\) lock or finite PMNS readout claim
+depends on the Koide block.
 
 \subsection{Amplitude-Balance Proof of Koide Form}
 
@@ -1196,36 +1198,21 @@ Propagation \(\epsilon_2\) & 0.04 & toy candidate \\
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabularx}{0.96\linewidth}{p{0.25\linewidth}p{0.25\linewidth}Y}
+\begin{tabularx}{0.92\linewidth}{p{0.30\linewidth}p{0.32\linewidth}Y}
 \toprule
-Freeze item & Value & SHA-256 \\
+Freeze item & Value & SHA-256 prefix \\
 \midrule
 TC-FLAVOR freeze & v1.1, July 2026 & version/date marker \\
-Reference script & \texttt{reference.py} &
-\begin{tabular}[t]{@{}l@{}}\tiny\texttt{6a256dd53f878949}\\
-\tiny\texttt{28832f223ee23a74}\\
-\tiny\texttt{a726d4f7bd297f22}\\
-\tiny\texttt{439f82d29c34e4e8}\end{tabular} \\
-Prediction table & \texttt{prediction\_table.csv} &
-\begin{tabular}[t]{@{}l@{}}\tiny\texttt{d571d49fb23bace2}\\
-\tiny\texttt{78dbcfabd088249a}\\
-\tiny\texttt{34e1716bb253538b}\\
-\tiny\texttt{60a2c14b0be6b219}\end{tabular} \\
-Neighbor ablation script & \texttt{neighbor\_ablation.py} &
-\begin{tabular}[t]{@{}l@{}}\tiny\texttt{28d403cb13ef413f}\\
-\tiny\texttt{946c3e9dba135669}\\
-\tiny\texttt{2fcf5c09db7cc0f4}\\
-\tiny\texttt{cb4c8b2d227d3029}\end{tabular} \\
-Neighbor ablation table & \texttt{neighbor\_ablation.csv} &
-\begin{tabular}[t]{@{}l@{}}\tiny\texttt{0c3cc2d342932e89}\\
-\tiny\texttt{6e4a4c61b252a4ce}\\
-\tiny\texttt{d9e4d5808fab8113}\\
-\tiny\texttt{2303b6eb565926a0}\end{tabular} \\
+Reference script & \texttt{reference.py} & \texttt{6a256dd53f878949} \\
+Prediction table & \texttt{prediction\_table.csv} & \texttt{d571d49fb23bace2} \\
+Neighbor ablation script & \texttt{neighbor\_ablation.py} & \texttt{28d403cb13ef413f} \\
+Neighbor ablation table & \texttt{neighbor\_ablation.csv} & \texttt{0c3cc2d342932e89} \\
 \bottomrule
 \end{tabularx}
-\caption{Prediction-freeze ledger.  Hashes are included to make the frozen
-outputs auditable and to discourage after-the-fact adjustment.  The arXiv
-source archive is rebuilt from these files by the reproduction script.}
+\caption{Prediction-freeze ledger.  Short SHA-256 prefixes identify the frozen
+artifacts in the PDF; the full hashes are recoverable from the versioned
+repository state.  The arXiv source archive is rebuilt from these files by the
+reproduction script.}
 \label{tab:prediction-freeze-ledger}
 \end{table}
 
@@ -1410,6 +1397,8 @@ The remaining unproved step is now sharper than before: one must derive, from
 non-null oriented closed relation satisfying conditions (i)--(iv).  The
 \(3:8\) count itself is not an arbitrary assignment inside TC-FLAVOR; it follows
 from minimal oriented closure once that source-selection principle is supplied.
+This is a minimality result inside the stated assumptions, not a universal
+uniqueness theorem for all possible flavor theories.
 
 \subsection{Closure-Density Uniqueness Lemma}
 
@@ -1638,6 +1627,11 @@ Tau Core theory.  It gives a concrete example of how a 4D quantum/flavor
 quantity can depend on orientation and phase, not merely on scalar amplitude.
 This is aligned with the Tau Core idea that complex phase can be a readout of
 an oriented cyclic response rather than a primitive object placed at the base.
+In the updated Tau Core quantum branch this idea is sharpened only at finite
+toy level: a protected phase/trace source skeleton with vanishing triple
+holonomy can support a finite complex Hilbert/Born packet.  Paper 15 does not
+use or prove that quantum recovery route; it only uses the weaker orientation
+and phase analogy inside the flavor sector.
 However, Paper 15 uses this only as a sector model.  A full Tau derivation would
 need a typed operator \(J_\tau\) or equivalent orientation structure with
 \[
@@ -1719,6 +1713,19 @@ The expected completion marker is:
 \]
 The public tests verify required files, locked reference-script output,
 prediction-table markers, claim-boundary phrases, and arXiv source contents.
+
+\section{Conclusion}
+
+TC-FLAVOR v1.1 is a compact flavor-sector Tau Core candidate.  It is strongest
+as an internally reproducible algebraic structure: a neutrino \(3:8\) lock
+derived inside the TC-FLAVOR role-counting layer, a finite PMNS
+readout-misalignment family, charged-lepton amplitude balance, and explicit
+falsification gates.  It remains speculative.  The next finite actions are not
+to promote the model as established physics, but to derive the missing bare
+Tau-base branch-selection theorem, strengthen closure-density from
+refinement-stable candidate to Tau-side protected invariant, derive the PMNS
+leakage selection rule, and only then test the toy propagation candidate against
+real or quasi-real long-baseline likelihood machinery.
 
 \appendix
 
@@ -1844,19 +1851,6 @@ entries are not used as central evidence.
 Correct.  The NuFIT, KATRIN, cosmology, and neutrinoless-double-beta
 comparisons are compatibility and falsification screens.  Validation would
 require future data and likelihood-level tests with frozen nuisance handling.
-
-\section{Conclusion}
-
-TC-FLAVOR v1.1 is a compact flavor-sector Tau Core candidate.  It is strongest
-as an internally reproducible algebraic structure: a neutrino \(3:8\) lock
-derived inside the TC-FLAVOR role-counting layer, a finite PMNS
-readout-misalignment family, charged-lepton amplitude balance, and explicit
-falsification gates.  It remains speculative.  The next finite actions are not
-to promote the model as established physics, but to derive the missing bare
-Tau-base branch-selection theorem, strengthen closure-density from
-refinement-stable candidate to Tau-side protected invariant, derive the PMNS
-leakage selection rule, and only then test the toy propagation candidate against
-real or quasi-real long-baseline likelihood machinery.
 
 \bibliographystyle{unsrt}
 \bibliography{refs}
