@@ -11,6 +11,21 @@ misalignment.  Its strongest internal outputs are the frozen neutrino `3:8`
 generator, a mass-splitting ratio, PMNS-like readout-misalignment predictions,
 and a charged-lepton Koide/split-angle block.
 
+The manuscript now also imports a later conditional source-side result. On an
+occupied traceless rank-three family carrier,
+`det(I+N)-1 + (1/2)||N^2||_HS^2` exactly yields the normalized stable family-
+contrast potential. Orientation reversal flips its cubic branch selector but
+not its instability. Unequal source weights give
+`delta=sqrt(eta/kappa)`, so physical occupation, equal curvature, the `3:8`
+lock and numerical PMNS/CKM phases remain unproved rather than being promoted
+by this algebraic completion.
+
+The source/body-side contrast is not identified with the observed 4D flavor
+pattern. The latter also depends on the terminal access/readout map. In the
+strict homogeneous-base branch the seed supplies transverse forcing and the
+base shapes the response; Paper 15 does not uniquely infer base, seed and
+readout shares from its PMNS-like outputs.
+
 ## Does Not Claim
 
 This package does not claim that Tau Core is established physics, does not

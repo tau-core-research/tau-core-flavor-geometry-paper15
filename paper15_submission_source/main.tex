@@ -1489,6 +1489,85 @@ This is a selection theorem for the frozen finite leakage family, not a proof
 that the leakage rules themselves follow from the bare Tau base.  The next
 Tau-side task is to derive rules 1--4 from a typed readout-interface principle.
 
+\subsection{Seed-Associated Characteristic Contrast Action}
+
+A later parent-theory result strengthens the source side without deriving the
+TC-FLAVOR leakage rules. Conditional on occupation of the seed-associated
+three-family carrier, let
+\begin{equation}
+ x=(x_0,x_1,x_2)\in\mathbb R^3,
+ \qquad \sum_i x_i=0,
+ \qquad N(x)=\diag(x_0,x_1,x_2).
+ \label{eq:family-contrast-coordinate}
+\end{equation}
+The characteristic identity is
+\begin{equation}
+ \det(I+N(x))-1=-\frac12\lVert x\rVert^2+x_0x_1x_2,
+ \label{eq:family-characteristic-identity}
+\end{equation}
+and tracelessness gives
+\begin{equation}
+ \frac12\lVert N(x)^2\rVert_{\rm HS}^2
+ =\frac14\lVert x\rVert^4.
+ \label{eq:family-composed-quartic}
+\end{equation}
+Hence the normalized characteristic/composed-response action
+\begin{equation}
+ \boxed{
+ \mathcal V_{\det}(x)=\det(I+N(x))-1
+ +\frac12\lVert N(x)^2\rVert_{\rm HS}^2}
+ \label{eq:family-characteristic-action}
+\end{equation}
+is exactly
+\begin{equation}
+ \mathcal V_{\det}(x)
+ =-\frac12\lVert x\rVert^2+x_0x_1x_2
+ +\frac14\lVert x\rVert^4.
+ \label{eq:family-normalized-potential}
+\end{equation}
+It has an unstable homogeneous point and a stable cyclic orbit represented by
+$x_*=(1/2,1/2,-1)$. Thus the occupied rank-three algebra supplies a canonical
+normalized family-contrast potential rather than an arbitrary polynomial
+shape.
+
+The coefficient claim remains conditional. The same objects admit
+\begin{equation}
+ \mathcal V_{\eta,\kappa}(x)
+ =\eta\bigl[\det(I+N(x))-1\bigr]
+ +\frac{\kappa}{2}\lVert N(x)^2\rVert_{\rm HS}^2,
+ \qquad \eta,\kappa>0,
+\end{equation}
+for which the dimensionless cubic/quadratic/quartic jet ratio is
+\begin{equation}
+ \delta=\sqrt{\eta/\kappa}.
+\end{equation}
+The normalized value $\delta=1$ therefore requires the additional common-
+curvature premise $\eta=\kappa$; a common action label does not prove it.
+
+Orientation reversal $N\mapsto-N$ flips the cubic term in
+Eq.~\eqref{eq:family-characteristic-identity} while preserving the negative
+quadratic instability and positive quartic stabilization. In this precise
+sense a source-owned orientation can select between mirror contrast branches,
+but charge--parity orientation does not create the instability or force family
+occupation. Once $x_*\neq0$ is frozen, the directed incidence $P_3N(x_*)$
+contains orthogonal even and odd Hermitian restrictions; a rank-two terminal
+can preserve the odd restriction. This proves a qualitative CP-capable
+descriptor route under the stated occupation and terminal assumptions. It
+does not derive the numerical PMNS phase, the $3{:}8$ closure-density lock,
+the leakage angle or CKM data reported elsewhere in this paper.
+
+The action in Eq.~\eqref{eq:family-characteristic-action} is source/body-side
+and is not identical to an observed 4D flavor contrast. A terminal flavor
+readout applies an additional source-frozen access map to the stabilized
+carrier; its Jacobian can filter the body contrast, and an observer-relative
+quantized exit may contribute its own realized contrast. Consequently this
+paper does not uniquely decompose the displayed PMNS-like or charged-lepton
+readouts into base susceptibility, seed forcing and terminal-access shares.
+In the homogeneous equivariant unique-response branch the seed is the
+transverse forcing and the base shapes its response; outside that branch an
+inhomogeneous base, mode mixing or spontaneous breaking remain exact
+alternatives.
+
 \subsection{Tau-Base Selection Route Verdict}
 
 The Tau Core theory architecture supplies a partial route toward the missing
@@ -1552,6 +1631,11 @@ B_\tau^{\mathrm{base}}\Rightarrow
 \]
 The next theory-level step is to derive, or explicitly assume, a Tau-side
 selection rule that makes closure density \(A_i/d_i\) the protected invariant.
+
+The characteristic action above closes a different question---the normalized
+shape of an occupied three-family contrast potential under equal source
+curvature. It does not select the family bundle, prove that equality, or
+derive the TC-FLAVOR closure-density and leakage rules.
 
 \subsection{Flavor Carrier and Null Policy}
 

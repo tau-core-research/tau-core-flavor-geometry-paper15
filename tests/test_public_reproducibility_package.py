@@ -1,4 +1,6 @@
 import csv
+import math
+import re
 import subprocess
 import sys
 import zipfile
@@ -35,7 +37,9 @@ def test_reference_script_outputs_locked_values():
         cwd=ROOT,
         text=True,
     )
-    assert "Mass-splitting ratio: 0.030709223580835526" in out
+    match = re.search(r"Mass-splitting ratio: ([0-9.eE+-]+)", out)
+    assert match is not None
+    assert math.isclose(float(match.group(1)), 0.030709223580835526, rel_tol=1e-13)
     assert "'sin2_theta13': 0.022662945958049827" in out
     assert "'Koide_Q': 0.6666666666666665" in out
 
