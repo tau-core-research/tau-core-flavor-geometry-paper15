@@ -62,13 +62,6 @@ Paper 15 is a theory-method and prediction-freeze paper.  It is useful for
 keeping a flavor-sector Tau Core candidate falsifiable and reproducible, not for
 claiming empirical confirmation.
 
-<!-- BEGIN OBSERVER UPDATE 20260914 -->
-## Observer realization update (2026-09-14)
+## Upstream Ownership, Inherited Results, and Scope Boundary
 
-These results do not select a particle spectrum, coupling constant, Higgs vacuum or gravitational terminal. Common source ancestry remains weaker than physical realization of those sectors.
-
-The manuscript distinguishes inherited BRAC contact, conditional coherent-state
-selection and interacting local covariance from physical observer identification,
-preparation and stable resolution. Those physical claims remain open. No
-empirical score was changed. The [dependency and source-result ledger](data/derived/observer_update_2026_09_14.json) records the assumptions and controls.
-<!-- END OBSERVER UPDATE 20260914 -->
+Within the Tau Core series (Foundation Papers I and III, Foundation IV / TD-0, Foundation V, [Paper 4 / Paper V CPR1 v1.0](https://github.com/tau-core-research/tau-core-higgs-module-paper4/blob/main/paper4_full_derivation/full_derivation.pdf#nameddest=cpr1) and [MSI1 v1.0](https://github.com/tau-core-research/tau-core-higgs-module-paper4/blob/main/paper4_full_derivation/full_derivation.pdf#nameddest=msi1), and [Foundation VI / Paper VII-A OIR1 v1.0](https://github.com/tau-core-research/tau-core-quantum-readout-foundation-paper-vi/blob/main/paperVI_submission_source/main.pdf#nameddest=oir1)), this repository owns only the frozen TC-FLAVOR v1.1 closure-balance and readout-misalignment ansatz. Conditional contact, local covariance, pair-transfer, source-work pairing, and surviving-source instrument results do not select a physical particle spectrum, coupling constant, Higgs vacuum, native source preparation, SI/clock calibration, or operational stable quantizer `Q_OS`, and no empirical or frozen compatibility score is changed; see [observer_update_2026_09_14.json](data/derived/observer_update_2026_09_14.json) and [publication_state_20261009.json](data/derived/publication_state_20261009.json).

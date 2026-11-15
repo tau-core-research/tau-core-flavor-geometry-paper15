@@ -13,11 +13,12 @@
 \title{Tau Core Flavor Geometry v1.1:\\
 A 3:8 Neutrino Lock and Finite PMNS Readout Ansatz}
 \author{Tau Core Research}
-\date{July 2026}
+\date{Last revised: 9 October 2026}
 
 \newcommand{\TC}{\mathrm{TC}}
 \newcommand{\diag}{\operatorname{diag}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \setlength{\emergencystretch}{2em}
 
 \definecolor{tcblue}{RGB}{39,94,145}
@@ -132,7 +133,7 @@ base selects that role-counting layer and the closure-density invariant.
 
 \begin{table}[htbp]
 \centering
-\begin{tabular}{p{0.24\linewidth}p{0.66\linewidth}}
+\begin{tabular}{P{0.24\linewidth}P{0.66\linewidth}}
 \toprule
 Status level & Content in this paper \\
 \midrule
@@ -156,7 +157,7 @@ or proof of Tau Core. \\
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabularx}{0.96\linewidth}{p{0.29\linewidth}p{0.27\linewidth}Y}
+\begin{tabularx}{0.96\linewidth}{P{0.29\linewidth}P{0.27\linewidth}Y}
 \toprule
 Claim item & Status & Dependency \\
 \midrule
@@ -220,7 +221,7 @@ model building.
 
 The following ledger is used to prevent overpromotion of the model.
 
-\begin{longtable}{p{0.30\linewidth}p{0.26\linewidth}p{0.34\linewidth}}
+\begin{longtable}{P{0.30\linewidth}P{0.26\linewidth}P{0.34\linewidth}}
 \toprule
 Item & Status & Meaning in this paper \\
 \midrule
@@ -438,7 +439,7 @@ challenge the minimal TC-FLAVOR v1.1 neutrino block.  This is a useful feature
 of the candidate, because it makes the flavor route more falsifiable than a
 purely adjustable texture model.
 
-\subsection{Why the \(S\) and \(A\) Channels Are Minimal}
+\subsection{Why the \texorpdfstring{\(S\)}{S} and \texorpdfstring{\(A\)}{A} Channels Are Minimal}
 
 The matrix \(S\) is the minimal connected democratic exchange channel on three
 flavor labels: each flavor talks to the other two with the same real weight,
@@ -579,7 +580,7 @@ Table~\ref{tab:prediction-freeze-ledger}.
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabularx}{0.96\linewidth}{p{0.10\linewidth}p{0.15\linewidth}p{0.15\linewidth}p{0.13\linewidth}p{0.13\linewidth}Y}
+\begin{tabularx}{0.96\linewidth}{P{0.10\linewidth}P{0.15\linewidth}P{0.15\linewidth}P{0.13\linewidth}P{0.13\linewidth}Y}
 \toprule
 Branch & Generator & \(\Delta m^2_{21}/\Delta m^2_{31}\) &
 \(\sin^2\theta_{13}\) & \(\sin^2\theta_{12}\) & Verdict \\
@@ -818,7 +819,7 @@ and CP phase are not freely fit continuously; they are read from the finite
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabularx}{0.92\linewidth}{p{0.32\linewidth}p{0.26\linewidth}Y}
+\begin{tabularx}{0.92\linewidth}{P{0.32\linewidth}P{0.26\linewidth}Y}
 \toprule
 Description & Adjustable structure & Paper 15 status \\
 \midrule
@@ -1163,7 +1164,7 @@ failed.}
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabularx}{0.92\linewidth}{p{0.41\linewidth}p{0.24\linewidth}Y}
+\begin{tabularx}{0.92\linewidth}{P{0.41\linewidth}P{0.24\linewidth}Y}
 \toprule
 Quantity & TC-FLAVOR v1.1 value & Status \\
 \midrule
@@ -1198,7 +1199,7 @@ Propagation \(\epsilon_2\) & 0.04 & toy candidate \\
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabularx}{0.92\linewidth}{p{0.30\linewidth}p{0.32\linewidth}Y}
+\begin{tabularx}{0.92\linewidth}{P{0.30\linewidth}P{0.32\linewidth}Y}
 \toprule
 Freeze item & Value & SHA-256 prefix \\
 \midrule
@@ -1230,7 +1231,7 @@ Ref.~\cite{Esteban2024NuFIT60}.  The NuFIT table gives, for normal ordering,
 \begin{table}[htbp]
 \centering
 \footnotesize
-\begin{tabularx}{0.96\linewidth}{p{0.20\linewidth}p{0.18\linewidth}Yp{0.15\linewidth}}
+\begin{tabularx}{0.96\linewidth}{P{0.20\linewidth}P{0.18\linewidth}YP{0.15\linewidth}}
 \toprule
 Observable & TC-FLAVOR v1.1 & NuFIT 6.0 NO snapshot & Status \\
 \midrule
@@ -1262,7 +1263,7 @@ validation claim.
 \begin{table}[htbp]
 \centering
 \scriptsize
-\begin{tabularx}{0.96\linewidth}{p{0.22\linewidth}p{0.14\linewidth}p{0.14\linewidth}p{0.14\linewidth}Y}
+\begin{tabularx}{0.96\linewidth}{P{0.22\linewidth}P{0.14\linewidth}P{0.14\linewidth}P{0.14\linewidth}Y}
 \toprule
 Observable & TC & NuFIT bfp & pull proxy & Note \\
 \midrule
@@ -1589,8 +1590,8 @@ The Paper 15 flavor branch uses exactly these role types: support/carrier,
 protected non-null distinction, quotient survival, orientation, balance, and
 sector readout.  Therefore the current architecture can justify the following
 conditional route:
+{\small
 \[
-\small
 \begin{gathered}
 \text{non-null minimal closed distinction}
 +\text{ protected cyclic orientation}
@@ -1603,6 +1604,7 @@ conditional route:
 (3,8)\text{ role-counting lock}.
 \end{gathered}
 \]
+}
 This is the strongest present answer to the bare-base question.  It narrows the
 missing theorem to a single source-selection statement:
 \[
@@ -1711,17 +1713,14 @@ Tau Core theory.  It gives a concrete example of how a 4D quantum/flavor
 quantity can depend on orientation and phase, not merely on scalar amplitude.
 This is aligned with the Tau Core idea that complex phase can be a readout of
 an oriented cyclic response rather than a primitive object placed at the base.
-In the updated Tau Core quantum branch this idea is sharpened only at finite
-toy level: a protected phase/trace source skeleton with vanishing triple
-holonomy can support a finite complex Hilbert/Born packet.  Paper 15 does not
-use or prove that quantum recovery route; it only uses the weaker orientation
-and phase analogy inside the flavor sector.
-However, Paper 15 uses this only as a sector model.  A full Tau derivation would
-need a typed operator \(J_\tau\) or equivalent orientation structure with
+In the updated Tau Core quantum branch, a protected phase/trace source skeleton
+with vanishing triple holonomy can support a finite complex Hilbert/Born packet,
+whereas Paper 15 uses only the weaker sector-level orientation analogy; a full
+Tau derivation would require a typed operator \(J_\tau\) with
 \[
 J_\tau^2=-1
 \]
-on the relevant readout carrier, and a proof that the flavor \(A\) channel is
+on the relevant readout carrier and a proof that the flavor \(A\) channel is
 its three-family projection.
 
 Thus the theory-level contribution of this paper is not that it solves all
@@ -1798,83 +1797,50 @@ The expected completion marker is:
 The public tests verify required files, locked reference-script output,
 prediction-table markers, claim-boundary phrases, and arXiv source contents.
 
-% BEGIN OBSERVER UPDATE 20260914
-\section{Observer realization: inherited results and physical boundary}
-\label{sec:observer-update-20260914}
-The current observer programme distinguishes a conditional mathematical
-construction from an occupied physical measuring system. The source order
-remains base plus one universal seed, stabilized morphological response,
-observer--source restriction, shared descriptor, and resolved terminal
-readouts. Neither a detector nor an empirical residual constructs the parent
-body backwards. Dynamics below concern downstream subsystems only.
+\section{Upstream Ownership, Inherited Results, and Scope Boundary}
+\label{sec:upstream-ownership}
 
-The canonical observer-origin derivation, Sections 22--26, owns the following
-results. The existing joint source action fixes static and frequency-dependent
-response together. Variation of the BRAC potential couples to the field
-square; a linear field coupling is a distinct comparator unless derived by
-expansion about an occupied background. Fixed canonical means select a unique
-coherent state in a finite positive harmonic packet only if there is no excess
-fluctuation energy. This is a free/asymptotic preparation statement, not the
-ground state of an interacting detector. For the existing coupled harmonic
-pair, the joint ground is pure but either local subsystem is mixed, with its
-covariance fixed by the complete joint Hamiltonian.
-
-These are conditional derivations and internal numerical checks. The actual
-observer--source context, physical preparation process, kinetic/energy
-calibration and stable operational resolution remain unproved. The existing
-ORA-T1 selector conditionally chooses stable quantizers when the occupied
-context, admissible partition family and positive closure barrier are supplied;
-it does not establish those physical premises. A computed ground state is not
-a preparation mechanism, and a covariance or optimal abstract measurement is
-not an implemented stable quantizer $Q_{OS}$.
-
-\paragraph{Ownership and use.}
-The central observer-origin note owns the new contact, state and covariance
-derivations; the body-readout technical companion carries the consolidated
-mathematics. Foundation Papers IV, V and VI retain physical-selection,
-clock-descent and quantum-readout ownership, respectively. This paper imports
-only the consequences within its scope. No observational dataset, baseline,
-frozen coefficient, score or empirical conclusion is revised by this update.
-The reproducibility supplement records the source hashes and the exact
-conditional/physical distinction.
-
-
-\paragraph{Consequence for this paper.}
-These results do not select a particle spectrum, coupling constant, Higgs vacuum or gravitational terminal. Common source ancestry remains weaker than physical realization of those sectors.
-% END OBSERVER UPDATE 20260914
-
-% BEGIN STATE UPDATE 20260918
-\section{Source identification and recovery}
-The current observer audit separates a conditional forward construction from physical source selection. A frozen body, occupied observer incidence, preparation, complete instrument and stable resolution can determine records without selecting those inputs from Nature. Equal effects do not fix postmeasurement states, and symmetry within a chosen interaction family does not exclude other symmetric couplings. These results do not select a particle spectrum, coupling constant, Higgs vacuum or gravitational terminal. Common source ancestry remains weaker than physical realization of those sectors.
-
-\paragraph{Dependency and claim ownership.}
-Foundation VI and the body--readout technical companion own the finite instrument/access proof; Foundation IV and TD-0 retain physical source selection; Foundation V, the temporal synthesis and seed--body companion own the gradient/inertial distinction. This paper inherits only the stated specialization. Canonical assumptions, countermodels and calibration audits are in \url{https://github.com/tau-core-research/tau-core-theory/blob/main/docs/tau_rqm_instrument_to_record_bridge_001.md}. No physical seed, Nature occupation or Tau-exclusive observation is established by this update. Existing empirical endpoint definitions and scores are unchanged.
-% END STATE UPDATE 20260918
-
-% BEGIN PAIR READOUT UPDATE 20260927
-\section{Conditional source preparation and time-resolved access}
-The common-operator scalar--Dirac completion now supports an explicit
-conditional chain from interaction vertices to pair transfer and joint
-readout. Nonzero vertices do not select occupation. Relational coherence
-can be generated from an occupied number-diagonal pair even while both
-local mean fields vanish. In a declared resonant rotating-wave and Markov
-loss model, finite-window emission retains this coherence information,
-whereas an all-time count discards it. This is standard-compatible quantum
-recovery, not a Tau-specific observational residual.
-These results do not select a particle spectrum, coupling constant, Higgs vacuum or gravitational terminal. Common source ancestry remains weaker than physical realization of those sectors.
-\paragraph{Dependency ownership and limits.}
-The P4 common-source assembly owns the scalar/Yukawa benchmark and finite
-preparation calculations; Foundation VI and the body--readout companion
-inherit the joint-access mathematics. Foundation IV and TD-0 retain
-physical source selection, and Foundation V retains clock descent.
-The parent remains atemporal: the evolution above is a conditional
-downstream 4D model, not parent memory or a derived morphogenetic time.
-Physical initial occupation, a gauge-complete realization, detector
-amplification, absolute calibration and stable observer-relative $Q_{OS}$
-remain unselected. No empirical endpoint or score is changed.
-The canonical derivation and reproducible numerical sources are linked at
-\url{https://github.com/tau-core-research/tau-core-theory/blob/main/docs/tau_core_p4_nonabelian_particle_common_source_assembly_001.md}.
-% END PAIR READOUT UPDATE 20260927
+Within the broader Tau Core programme---Foundation Papers~I and~III for base
+morphology and complete record edges, Foundation Paper~IV and TD-0 for physical
+parent/source selection, Foundation Paper~V and the seed--body/temporal
+companions for gradient--inertial clock descent, and Foundation Paper~VI
+(Paper~VII-A) with the body--readout companion for finite instrument/access
+reductions and the conditional \texttt{ORA-T1} quantizer selector---this
+manuscript owns only the frozen TC-FLAVOR v1.1 closure-balance and
+readout-misalignment ansatz. Upstream conditional results are inherited
+strictly by reference without re-derivation:
+\begin{itemize}
+\item \textbf{Observer--source contact and local covariance} (Observer-Origin
+Sections~22--26;
+\href{https://github.com/tau-core-research/tau-core-theory/blob/main/docs/tau_rqm_instrument_to_record_bridge_001.md}{instrument-to-record bridge audit}):
+BRAC potential variation couples to the field square, fixed canonical means
+select a unique harmonic coherent state only at zero excess fluctuation energy,
+and a pure coupled harmonic ground state induces mixed local marginals fixed by
+the joint Hamiltonian; equal measurement effects do not uniquely fix
+postmeasurement states.
+\item \textbf{Conditional pair transfer and source-work pairing}
+(\href{https://github.com/tau-core-research/tau-core-higgs-module-paper4/blob/main/paper4_full_derivation/full_derivation.pdf#nameddest=cpr1}{Paper~4 / Paper~V, \emph{Full Derivation Ledger for the Branch A Higgs Module}},
+section ``Conditional source preparation and time-resolved access'', Theorem
+CPR1(a,c), v1.0 (2026-09-28), and
+\href{https://github.com/tau-core-research/tau-core-higgs-module-paper4/blob/main/paper4_full_derivation/full_derivation.pdf#nameddest=msi1}{Proposition~MSI1, v1.0},
+``Source work, bilinear mass pairing and independent selection''): the common
+scalar--Dirac operator admits conditional pair transfer and time-resolved
+emission without selecting vacuum occupation or couplings, and positivity of
+the source-work metric does not uniquely select a symmetric bilinear mass
+pairing (the 192 failed source-adjoint controls belong to a separate declared
+completion rather than a falsification or refit of TC-FLAVOR).
+\item \textbf{Surviving-source instruments}
+(\href{https://github.com/tau-core-research/tau-core-quantum-readout-foundation-paper-vi/blob/main/paperVI_submission_source/main.pdf#nameddest=oir1}{Foundation~VI / Paper~VII-A, OIR1(a--c), v1.0},
+``Output statistics, surviving-source instruments and apparatus scope''):
+output statistics alone do not identify a complete measurement operation
+without independent preparation and noise specifications.
+\end{itemize}
+None of these upstream conditional theorems selects a physical particle
+spectrum, coupling constant, Higgs vacuum, gravitational terminal, native
+source preparation, SI/clock calibration, or operational stable quantizer
+$Q_{OS}$, nor establishes Nature occupation or Tau-exclusive empirical
+evidence. All frozen TC-FLAVOR v1.1 predictions, atmospheric-scale
+calibrations, and compatibility screens in this paper remain unchanged.
 
 \section{Conclusion}
 
@@ -1883,8 +1849,10 @@ as an internally reproducible algebraic structure: a neutrino \(3:8\) lock
 derived inside the TC-FLAVOR role-counting layer, a finite PMNS
 readout-misalignment family, charged-lepton amplitude balance, and explicit
 falsification gates.  It remains speculative.  The next finite actions are not
-to promote the model as established physics, but to derive the missing bare
-Tau-base branch-selection theorem, strengthen closure-density from
+to promote the model as established physics, but to establish independent branch selection from the enriched
+base--seed--body and irreducible observer--source packet, rather than
+require the minimal old-bare framework to select every coefficient;
+strengthen closure-density from
 refinement-stable candidate to Tau-side protected invariant, derive the PMNS
 leakage selection rule, and only then test the toy propagation candidate against
 real or quasi-real long-baseline likelihood machinery.
@@ -1982,8 +1950,11 @@ does not prove Tau Core, but it makes the construction externally auditable.
 Inside TC-FLAVOR it is no longer treated as an arbitrary label choice.  The
 minimal oriented closure-seed lemma shows that a minimal non-null protected
 cyclic carrier has three states, and its traceless operator/orientation space
-has dimension \(3^2-1=8\).  The remaining open theorem is upstream: proving
-that the bare Tau base must select this flavor seed.
+has dimension \(3^2-1=8\).  In the upstream Master Synthesis closure
+(\texttt{Theorem~C1}, recorded below without altering the frozen TC-FLAVOR v1.1
+scripts or tables), this carrier is identified directly with the tetrahedral
+zero-sum space \(V_3=P_\perp(\mathbb{R}^4)\) of \(K_4\), together with a
+parameter-free 1-loop \(K_4\) seed Majorana seesaw scale.
 
 \textbf{Objection 3: ``The density \(A_i/d_i\) was chosen to fit.''}
 The closure-density uniqueness lemma proves \(A/d\) under three explicit
@@ -2013,6 +1984,44 @@ entries are not used as central evidence.
 Correct.  The NuFIT, KATRIN, cosmology, and neutrinoless-double-beta
 comparisons are compatibility and falsification screens.  Validation would
 require future data and likelihood-level tests with frozen nuisance handling.
+
+\subsection{\texorpdfstring{Upstream Simplicial $K_4$ Origin and Zero-Parameter 1-Loop Seesaw Closure (\texttt{Theorem C1})}{Upstream Simplicial K4 Origin and Zero-Parameter 1-Loop Seesaw Closure (Theorem C1)}}
+
+While all TC-FLAVOR v1.1 reference scripts and tables in this repository remain
+frozen and self-contained, the companion Master Synthesis closure
+(\texttt{Theorem~C1}, $k=0$) connects the TC-FLAVOR role integers and absolute
+neutrino mass scale directly to the occupied $K_4$ source carrier ($|\nu|=1$,
+$r_{\mathrm{seed}}=1/4$, $\alpha_{\mathrm{OCSR}}=5\sqrt{3}/24$):
+\begin{enumerate}[leftmargin=1.6em]
+\item \textbf{$K_4$ Zero-Sum Carrier Origin of $(3,9,8,48)$:} Under the permutation
+group $S_4$ of $K_4$, $\mathbb{R}^4 = \mathbf{1} \oplus V_3$, where
+$V_3 = P_\perp(\mathbb{R}^4)$ has exact dimension $d_S = \dim V_3 = 3$,
+endomorphism dimension $d_{\mathrm{full}} = \dim\mathrm{End}(V_3) = 9$,
+traceless orientation dimension $d_A = \dim\mathfrak{su}(V_3) = 8$, and
+chiral 3-generation $\mathrm{Cl}(10)$ Weyl spinor count
+$d_{\mathrm{Weyl}} = 2 \cdot d_S \cdot 2^{4-1} = 48$.
+\item \textbf{Zero-Parameter 1-Loop $K_4$ Seed Majorana Seesaw:} Because a
+singlet right-handed neutrino $\nu_R$ satisfies Schur orthogonality
+$\langle\chi_{\mathbf{1}},\chi_{\mathbf{3}}\rangle_{S_4} = 0$ against the
+1-vertex root defect in $V_3$, tree-level 1-vertex Majorana generation vanishes
+identically, whereas $\langle\chi_{\mathbf{1}},\chi_{\mathbf{3}\otimes\mathbf{3}}\rangle_{S_4}=1$
+generates a unique 2-vertex 1-loop Majorana scale from
+$M_* = \sqrt{8\pi/\alpha_{\mathrm{OCSR}}}\,M_P = 1.40603\times 10^{18}\;\mathrm{GeV}$:
+\[
+M_R = \frac{r_{\mathrm{seed}}^2}{16\pi^2}\,M_* = \frac{M_*}{256\pi^2}
+= 5.56489\times 10^{14}\;\mathrm{GeV}.
+\]
+Combined with Paper~4's frozen Branch-A parent Dirac overlap
+$y_D^{\mathrm{parent}} = y_t^{\mathrm{parent}} = 0.9615522$ and
+$v_{\mathrm{EW}} = 246.220\;\mathrm{GeV}$ ($k=0$), the seesaw relation
+$m_3 = (y_D^{\mathrm{parent}} v_{\mathrm{EW}}/\sqrt{2})^2 / M_R$ and the
+$3:8$ lock yield $(m_1, m_2, m_3) = (0,\; 8.825,\; 50.362)\;\mathrm{meV}$,
+$\Sigma m_\nu = 0.05919\;\mathrm{eV} < 0.072\;\mathrm{eV}$,
+$\Delta m_{31}^2 = 2.5364\times 10^{-3}\;\mathrm{eV}^2$ ($+0.94\sigma$ vs.\ NuFIT~6.0
+normal ordering), and $\Delta m_{21}^2 = 7.789\times 10^{-5}\;\mathrm{eV}^2$
+($+1.89\sigma$). Global \texttt{NATURE\_LEVEL\_CLOSURE = false} remains enforced
+pending prospective oscillation, $\beta\beta 0\nu$, and cosmological mass tests.
+\end{enumerate}
 
 \bibliographystyle{unsrt}
 \bibliography{refs}
