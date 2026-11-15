@@ -1992,21 +1992,29 @@ frozen and self-contained, the companion Master Synthesis closure
 (\texttt{Theorem~C1}, $k=0$) connects the TC-FLAVOR role integers and absolute
 neutrino mass scale directly to the occupied $K_4$ source carrier ($|\nu|=1$,
 $r_{\mathrm{seed}}=1/4$, $\alpha_{\mathrm{OCSR}}=5\sqrt{3}/24$):
-\begin{enumerate}[leftmargin=1.6em]
+\begin{enumerate}
 \item \textbf{$K_4$ Zero-Sum Carrier Origin of $(3,9,8,48)$:} Under the permutation
 group $S_4$ of $K_4$, $\mathbb{R}^4 = \mathbf{1} \oplus V_3$, where
 $V_3 = P_\perp(\mathbb{R}^4)$ has exact dimension $d_S = \dim V_3 = 3$,
 endomorphism dimension $d_{\mathrm{full}} = \dim\mathrm{End}(V_3) = 9$,
 traceless orientation dimension $d_A = \dim\mathfrak{su}(V_3) = 8$, and
-chiral 3-generation $\mathrm{Cl}(10)$ Weyl spinor count
-$d_{\mathrm{Weyl}} = 2 \cdot d_S \cdot 2^{4-1} = 48$.
-\item \textbf{Zero-Parameter 1-Loop $K_4$ Seed Majorana Seesaw:} Because a
+chiral 3-generation $\mathrm{Spin}(10) \subset \mathrm{Cl}(10)$ semi-spinor
+dimension $d_{\mathrm{Weyl}} = d_S \cdot \dim\mathcal{S}_+^{\mathrm{Spin}(10)}
+= 3 \times 2^{10/2-1} = 3 \times 16 = 48 = 2 d_S d_A$. Diagonalizing the locked
+neutrino generator $G_\nu = -d_S S + d_A A = -3S + 8A$ on $V_3$ yields exact
+eigenvalues $\{3 - 8\sqrt{3},\, -6,\, 3 + 8\sqrt{3}\}$ and the parameter-free
+algebraic normal-ordering mass-squared ratio
+$\Delta m_{21}^2/\Delta m_{31}^2 = (8\sqrt{3}-9)^2/768 = 91/256 - 3\sqrt{3}/16
+= 0.0307092236$.
+\item \textbf{Zero-Parameter 2-Vertex Passarino--Veltman $K_4$ Seesaw \& 1-Loop Weinberg $d=5$ RG Stability:} Because a
 singlet right-handed neutrino $\nu_R$ satisfies Schur orthogonality
 $\langle\chi_{\mathbf{1}},\chi_{\mathbf{3}}\rangle_{S_4} = 0$ against the
 1-vertex root defect in $V_3$, tree-level 1-vertex Majorana generation vanishes
 identically, whereas $\langle\chi_{\mathbf{1}},\chi_{\mathbf{3}\otimes\mathbf{3}}\rangle_{S_4}=1$
 generates a unique 2-vertex 1-loop Majorana scale from
-$M_* = \sqrt{8\pi/\alpha_{\mathrm{OCSR}}}\,M_P = 1.40603\times 10^{18}\;\mathrm{GeV}$:
+$M_* = \sqrt{8\pi/\alpha_{\mathrm{OCSR}}}\,M_P = 1.40603\times 10^{18}\;\mathrm{GeV}$
+at unit $\overline{\mathrm{MS}}$ Passarino--Veltman normalization
+$c_{\mathrm{UV}} = B_0(0; M_*, M_*)|_{\mu=M_*} = 1$:
 \[
 M_R = \frac{r_{\mathrm{seed}}^2}{16\pi^2}\,M_* = \frac{M_*}{256\pi^2}
 = 5.56489\times 10^{14}\;\mathrm{GeV}.
@@ -2015,11 +2023,20 @@ Combined with Paper~4's frozen Branch-A parent Dirac overlap
 $y_D^{\mathrm{parent}} = y_t^{\mathrm{parent}} = 0.9615522$ and
 $v_{\mathrm{EW}} = 246.220\;\mathrm{GeV}$ ($k=0$), the seesaw relation
 $m_3 = (y_D^{\mathrm{parent}} v_{\mathrm{EW}}/\sqrt{2})^2 / M_R$ and the
-$3:8$ lock yield $(m_1, m_2, m_3) = (0,\; 8.825,\; 50.362)\;\mathrm{meV}$,
+$3:8$ lock yield $(m_1, m_2, m_3) = (0,\; 8.826,\; 50.362)\;\mathrm{meV}$,
 $\Sigma m_\nu = 0.05919\;\mathrm{eV} < 0.072\;\mathrm{eV}$,
 $\Delta m_{31}^2 = 2.5364\times 10^{-3}\;\mathrm{eV}^2$ ($+0.94\sigma$ vs.\ NuFIT~6.0
 normal ordering), and $\Delta m_{21}^2 = 7.789\times 10^{-5}\;\mathrm{eV}^2$
-($+1.89\sigma$). Global \texttt{NATURE\_LEVEL\_CLOSURE = false} remains enforced
+($+1.89\sigma$). Integrating the coupled 1-loop SM + Weinberg $d=5$ RGEs
+($16\pi^2\frac{\mathrm{d}\ln\kappa_W}{\mathrm{d}\ln\mu} = -3g_2^2 + 4\lambda + 6y_t^2$)
+proves that $\Delta m_{21}^2/\Delta m_{31}^2$ is scheme-independent and RG-invariant
+to $<6\times 10^{-5}$, while running across Paper~4's Branch-A stabilizer threshold
+$M_{\mathrm{stab}} = 3\;\mathrm{TeV}\to m_Z$ ($\eta_W = 0.9207$) gives
+$m_3 = 46.37\;\mathrm{meV}$ and $\Delta m_{31}^2 = 2.150\times 10^{-3}\;\mathrm{eV}^2$,
+so the 1-loop UV-to-IR threshold band $\Delta m_{31}^2 \in [2.15, 2.54]\times 10^{-3}\;\mathrm{eV}^2$
+($m_3 \in [46.4, 50.4]\;\mathrm{meV}$, $c_{\mathrm{UV}}\in[0.85,1.00]$) squarely
+brackets NuFIT~6.0 ($2.511\times 10^{-3}\;\mathrm{eV}^2$). Global
+\texttt{NATURE\_LEVEL\_CLOSURE} remains strictly \texttt{false}
 pending prospective oscillation, $\beta\beta 0\nu$, and cosmological mass tests.
 \end{enumerate}
 

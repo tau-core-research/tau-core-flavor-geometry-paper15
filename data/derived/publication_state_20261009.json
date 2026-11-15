@@ -4,7 +4,9 @@
     {
       "source": "paper15_submission_source/main.tex",
       "role": "mass",
-      "source_sha256": "ca8ceea250ac597c62256f7c75496b56bcf1308fe0f0acd29d4c96361c4735b0"
+      "source_sha256": "e0ae76a9d29a5fdf9698b219ac7fab553a765d148d7d42f54c8f0bf925845e1c",
+      "source_sha256_before_20261115": "ca8ceea250ac597c62256f7c75496b56bcf1308fe0f0acd29d4c96361c4735b0",
+      "current_source_update": "Adversarial mathematical-physics hardening (Spin(10) Cl(10), B_0=1 seesaw, 1-loop Weinberg RGE, exact SymPy 3:8 ratio; 2026-11-15)"
     }
   ],
   "empirical_scores_changed": false,
